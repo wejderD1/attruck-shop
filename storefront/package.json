@@ -1,0 +1,60 @@
+{
+  "name": "nuxt-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "concurrently \"nuxt dev\" \"cd ../server && npm run dev\"",
+    "dev:only": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^6.7.2",
+    "@fortawesome/fontawesome-svg-core": "^6.7.2",
+    "@fortawesome/free-brands-svg-icons": "^6.7.2",
+    "@fortawesome/free-solid-svg-icons": "^6.7.2",
+    "@fortawesome/vue-fontawesome": "^3.0.8",
+    "@nuxt/content": "^3.7.1",
+    "@nuxt/eslint": "^1.4.1",
+    "@nuxt/fonts": "^0.11.4",
+    "@nuxt/icon": "^1.14.0",
+    "@nuxt/image": "^1.10.0",
+    "@nuxt/scripts": "^0.11.8",
+    "@nuxt/test-utils": "^3.19.1",
+    "@nuxt/ui": "^3.2.0",
+    "@nuxtjs/i18n": "^9.5.6",
+    "@nuxtjs/sitemap": "^7.4.7",
+    "@pinia/nuxt": "^0.11.1",
+    "@tailwindcss/vite": "^4.1.8",
+    "@unhead/vue": "^2.0.10",
+    "@vueuse/core": "^13.5.0",
+    "@vueuse/shared": "^13.5.0",
+    "attruck-portfolio": "file:..",
+    "better-sqlite3": "^12.2.0",
+    "eslint": "^9.28.0",
+    "lodash": "^4.17.21",
+    "lucide-vue-next": "^0.524.0",
+    "nuxt": "3.21.2",
+    "pinia-plugin-persistedstate": "^4.5.0",
+    "swiper": "^11.2.8",
+    "typescript": "^5.8.3",
+    "vue": "3.5.16",
+    "vue-router": "4.5.1"
+  },
+  "devDependencies": {
+    "@iconify-json/lucide": "^1.2.53",
+    "@nuxtjs/google-fonts": "^3.2.0",
+    "autoprefixer": "^10.4.21",
+    "concurrently": "^9.1.2",
+    "nodemon": "^3.1.10",
+    "postcss": "^8.5.4",
+    "tailwindcss": "^4.1.8"
+  },
+  "overrides": {
+    "@nuxt/schema": "3.21.2",
+    "vue": "3.5.16",
+    "vue-router": "4.5.1"
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "_id": "670000000000000000000301",
+    "userId": "670000000000000000000001",
+    "orderNumber": "261128-001",
+    "items": [
+      {
+        "itemId": "CH-TRUCK-FOAM-20L",
+        "quantity": 1,
+        "price": 189.00,
+        "currency": "PLN",
+        "name": "Aktywna piana do mycia TIR i plandek TENZI Truck Clean 20L"
+      },
+      {
+        "itemId": "FR-FT230LED",
+        "quantity": 2,
+        "price": 229.00,
+        "currency": "PLN",
+        "name": "Lampa tylna zespolona LED FRISTOM FT-230 12/24V kierunkowskaz dynamiczny"
+      }
+    ],
+    "shippingInfo": {
+      "fullName": "Jan Kowalski",
+      "street": "ul. Portowa 23",
+      "apt": "",
+      "city": "Radomsko",
+      "state": "łódzkie",
+      "code": "97-500",
+      "phone": "501-234-567",
+      "email": "demo@attruck.eu",
+      "saveAddress": true,
+      "shippingMethod": "courier",
+      "deliveryCost": 0,
+      "deliveryDesc": null
+    },
+    "paymentMethod": "p24",
+    "totalAmount": 647.00,
+    "status": "confirmed",
+    "createdAt": "2026-11-28T09:15:00.000Z",
+    "updatedAt": "2026-11-28T09:16:00.000Z"
+  }
+]

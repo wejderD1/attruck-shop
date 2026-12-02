@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="16" fill="url(#bg)"/>
+  <circle cx="200" cy="142" r="92" fill="#38bdf8" fill-opacity="0.09"/>
+  <rect x="112" y="114" width="150" height="64" rx="10" fill="#1d4ed8"/>
+        <path d="M238 114 L274 114 L292 142 L292 178 L238 178 Z" fill="#2563eb"/>
+        <rect x="246" y="124" width="32" height="22" rx="4" fill="#e0f2fe"/>
+        <circle cx="152" cy="182" r="18" fill="#0f172a" stroke="#cbd5e1" stroke-width="5"/>
+        <circle cx="262" cy="182" r="18" fill="#0f172a" stroke="#cbd5e1" stroke-width="5"/>
+  <text x="200" y="252" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1d4ed8">CZESCI DO BUSOW</text>
+  <text x="200" y="274" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#475569">Sprinter / Ducato / Master</text>
+</svg>

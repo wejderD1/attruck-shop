@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 80" width="220" height="80">
+  <rect width="220" height="80" rx="10" fill="#ffffff"/>
+  <rect x="8" y="8" width="204" height="64" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="110" y="48" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="1.5" fill="#15803d">BANNER</text>
+</svg>

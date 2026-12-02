@@ -1,0 +1,4002 @@
+[
+    {
+        "groupCode": "001",
+        "groupName": "PIORA WYCIERACZEK MTX"
+    },
+    {
+        "groupCode": "002",
+        "groupName": "DZWIGNIE ROZPIERAKA MTX"
+    },
+    {
+        "groupCode": "003",
+        "groupName": "KLOCKI HAMULCOWE MTX"
+    },
+    {
+        "groupCode": "003P",
+        "groupName": "KLOCKI HAMULCOWE MTX PREMIUM"
+    },
+    {
+        "groupCode": "004",
+        "groupName": "STEROWANIE SKRZYNI BIEGOW I SPRZEGLA"
+    },
+    {
+        "groupCode": "1%",
+        "groupName": "150000"
+    },
+    {
+        "groupCode": "100",
+        "groupName": "NARZEDZIA TOPEX"
+    },
+    {
+        "groupCode": "110",
+        "groupName": "NARZEDZIA HIT"
+    },
+    {
+        "groupCode": "120",
+        "groupName": "ANSA PIERSCIENIE"
+    },
+    {
+        "groupCode": "1261",
+        "groupName": "ZBIORNIKI WYROWNAWCZE"
+    },
+    {
+        "groupCode": "13",
+        "groupName": "FILTRY MANN-HUMMEL"
+    },
+    {
+        "groupCode": "140",
+        "groupName": "METALPOL SPREZYNY"
+    },
+    {
+        "groupCode": "16",
+        "groupName": "CZESCI ANDORIA"
+    },
+    {
+        "groupCode": "22",
+        "groupName": "DRAZKI KIEROWNICZE POLSKIE"
+    },
+    {
+        "groupCode": "3G",
+        "groupName": "3G"
+    },
+    {
+        "groupCode": "3M",
+        "groupName": "3M Polska"
+    },
+    {
+        "groupCode": "3M+",
+        "groupName": "DO 20zl"
+    },
+    {
+        "groupCode": "3MK",
+        "groupName": "AKCESORIA 3MK"
+    },
+    {
+        "groupCode": "444",
+        "groupName": "PROKOM"
+    },
+    {
+        "groupCode": "4MAT",
+        "groupName": "DYWANIKI WELUROWE SAMOCHODY CIEZAROWE"
+    },
+    {
+        "groupCode": "4MAX",
+        "groupName": "4MAX"
+    },
+    {
+        "groupCode": "4U",
+        "groupName": "4U AUTOPARTS"
+    },
+    {
+        "groupCode": "502",
+        "groupName": "OLEJE MOBIL"
+    },
+    {
+        "groupCode": "503",
+        "groupName": "REGENERACJA"
+    },
+    {
+        "groupCode": "504",
+        "groupName": "RDZENIE"
+    },
+    {
+        "groupCode": "51",
+        "groupName": "USZCZELNIACZE SSR"
+    },
+    {
+        "groupCode": "54",
+        "groupName": "LUSTERKA MARTYL"
+    },
+    {
+        "groupCode": "700",
+        "groupName": "FILTRY FILTRON"
+    },
+    {
+        "groupCode": "750",
+        "groupName": "LOZYSKA"
+    },
+    {
+        "groupCode": "777",
+        "groupName": "IMPORT ROZNE"
+    },
+    {
+        "groupCode": "878",
+        "groupName": "PASKI KLINOWE"
+    },
+    {
+        "groupCode": "879",
+        "groupName": "USZCZELNIACZE ORSIM"
+    },
+    {
+        "groupCode": "88",
+        "groupName": "PRZEWODY HYDRAUL."
+    },
+    {
+        "groupCode": "880",
+        "groupName": "RESORY"
+    },
+    {
+        "groupCode": "94",
+        "groupName": "PRZEWODY WYSOKIEGO CISNIENIA"
+    },
+    {
+        "groupCode": "A2A",
+        "groupName": "KOLPAKI NIERDZEWNE i PLASTIKOWE A2A"
+    },
+    {
+        "groupCode": "ABAK",
+        "groupName": "LAMPY ABAKUS"
+    },
+    {
+        "groupCode": "AC",
+        "groupName": "AKCESORIA ELEKTRYCZNE"
+    },
+    {
+        "groupCode": "ACR",
+        "groupName": "Mechanizmy podnoszenia szyb-AC Rolcar"
+    },
+    {
+        "groupCode": "ACTI",
+        "groupName": "PLYNY DO CHLODNIC I SPRYSKIWACZY ACTIVE"
+    },
+    {
+        "groupCode": "ADAI",
+        "groupName": "ELEMENTY ZABUDOWY NACZEP ADAICO"
+    },
+    {
+        "groupCode": "ADBL",
+        "groupName": "ADBLUE"
+    },
+    {
+        "groupCode": "ADD",
+        "groupName": "AMORTYZATORY-ADD"
+    },
+    {
+        "groupCode": "ADR",
+        "groupName": "ZESTAWY I ARTYKULY ADR"
+    },
+    {
+        "groupCode": "AE",
+        "groupName": "CZESCI SILNIKOWE AE"
+    },
+    {
+        "groupCode": "AEOL",
+        "groupName": "OPONY AEOLUS"
+    },
+    {
+        "groupCode": "AERO",
+        "groupName": "PODUSZKI MTX"
+    },
+    {
+        "groupCode": "AFO",
+        "groupName": "AFO ALUMINIOWE ZBIORNIKI PALIWA"
+    },
+    {
+        "groupCode": "AGIP",
+        "groupName": "OLEJE I SMARY-AGIP"
+    },
+    {
+        "groupCode": "AGIS",
+        "groupName": "SILOWNIKI SPRZEGLA AGIS"
+    },
+    {
+        "groupCode": "AIR",
+        "groupName": "AIRCRAFT"
+    },
+    {
+        "groupCode": "AIRR",
+        "groupName": "NAGRZEWNICE NA PODCZERWIEN AIIREX+AKCESO"
+    },
+    {
+        "groupCode": "AIRS",
+        "groupName": "AIRSPRINGS"
+    },
+    {
+        "groupCode": "AJUS",
+        "groupName": "USZCZELKI AJUSA"
+    },
+    {
+        "groupCode": "AKC",
+        "groupName": "AKCESORIA SAMOCHODOWE"
+    },
+    {
+        "groupCode": "ALBO",
+        "groupName": "CZESCI ZAMIENNE ALBONAIR"
+    },
+    {
+        "groupCode": "ALFD",
+        "groupName": "SEPARATORY OLEJU ALFDEX"
+    },
+    {
+        "groupCode": "ALKO",
+        "groupName": "AMORTYZATORY ALKO"
+    },
+    {
+        "groupCode": "ALM",
+        "groupName": "ALKOMATY"
+    },
+    {
+        "groupCode": "AMH",
+        "groupName": "CZEŚCI LCV/BUS"
+    },
+    {
+        "groupCode": "AMOR",
+        "groupName": "AMORTYZATORY INNE"
+    },
+    {
+        "groupCode": "AMPR",
+        "groupName": "CZUJNIKI NOX -AMPRO"
+    },
+    {
+        "groupCode": "AMS",
+        "groupName": "ELEMENTY NACZEPA"
+    },
+    {
+        "groupCode": "ANWA",
+        "groupName": "ANWA"
+    },
+    {
+        "groupCode": "AOPO",
+        "groupName": "AKCESORIA OPONIARSKIE"
+    },
+    {
+        "groupCode": "AROL",
+        "groupName": "ZAPACHY SAMOCHODWOE GENERAL FRESH AROLA"
+    },
+    {
+        "groupCode": "AROM",
+        "groupName": "ZAPACHY SAMOCHODOWE AROMA"
+    },
+    {
+        "groupCode": "AS",
+        "groupName": "ALTERNATORY I ROZRUSZNIKI AS-PL"
+    },
+    {
+        "groupCode": "ASBO",
+        "groupName": "CZESCI ARTYKULY METALOWE"
+    },
+    {
+        "groupCode": "ASM",
+        "groupName": "UKLADY WYDECHOWE ASMET BUS  TLUMIK"
+    },
+    {
+        "groupCode": "ASPO",
+        "groupName": "ASPOCK"
+    },
+    {
+        "groupCode": "ATAS",
+        "groupName": "CHEMIA ATAS - PLAK"
+    },
+    {
+        "groupCode": "ATEX",
+        "groupName": "ATEX"
+    },
+    {
+        "groupCode": "ATP",
+        "groupName": "ATP"
+    },
+    {
+        "groupCode": "AUG",
+        "groupName": "CZESCI FIAT DUCATO/PEUGEOT BOXER"
+    },
+    {
+        "groupCode": "AUGE",
+        "groupName": "AUGER"
+    },
+    {
+        "groupCode": "AURO",
+        "groupName": "NAGRZEWNICE AURORA"
+    },
+    {
+        "groupCode": "AUT-",
+        "groupName": "TOWARY TYMCZASOWE AUT"
+    },
+    {
+        "groupCode": "AUTF",
+        "groupName": "ZESTAWY DO ZACISKOW HAMULCOWYCH BUS"
+    },
+    {
+        "groupCode": "AUTO",
+        "groupName": "LAMPY BŁYSK.-ELEKTRA"
+    },
+    {
+        "groupCode": "AVA1",
+        "groupName": "CHLODNICE POWIETRZA HIGHWAY"
+    },
+    {
+        "groupCode": "AVA2",
+        "groupName": "CHLODNICE OLEJU HIGHWAY"
+    },
+    {
+        "groupCode": "AVA3",
+        "groupName": "VISCO HIGHWAY"
+    },
+    {
+        "groupCode": "AVA4",
+        "groupName": "ZBIORNIKI WYROWNAWCZE HIGHWAY"
+    },
+    {
+        "groupCode": "AVA5",
+        "groupName": "SPREZARKI KLIMATYZACJI HIGHWAY"
+    },
+    {
+        "groupCode": "AVA6",
+        "groupName": "CHLODNICE KLIMATYZACJI HIGHWAY"
+    },
+    {
+        "groupCode": "AVA7",
+        "groupName": "PAROWNIKI KLIMATYZACJI HIGHWAY"
+    },
+    {
+        "groupCode": "AVA8",
+        "groupName": "OSUSZACZE KLIMATYZACJI HIGHWAY"
+    },
+    {
+        "groupCode": "AVA9",
+        "groupName": "SILNIKI DMUCHAWY HIGHWAY"
+    },
+    {
+        "groupCode": "AVAA",
+        "groupName": "NAGRZEWNICE HIGHWAY"
+    },
+    {
+        "groupCode": "AVAB",
+        "groupName": "RECYRKULATORY SPALIN HIGHWAY"
+    },
+    {
+        "groupCode": "AVIA",
+        "groupName": "OLEJE I SMARY AVIA"
+    },
+    {
+        "groupCode": "AWNA",
+        "groupName": "NARZEDZIA I WYPOSAZENIE WARSZT AW-NARZED"
+    },
+    {
+        "groupCode": "AYD",
+        "groupName": "DRAZKI KIEROWNICZE ,ZAWIESZENIA"
+    },
+    {
+        "groupCode": "AYFA",
+        "groupName": "AYFAR-REFLEKTORY"
+    },
+    {
+        "groupCode": "BAGN",
+        "groupName": "ZBIORNIKI POWIETRZA BAGEN"
+    },
+    {
+        "groupCode": "BALD",
+        "groupName": "FILTRY BALDWIN"
+    },
+    {
+        "groupCode": "BANN",
+        "groupName": "AKUMULATORY BANNER"
+    },
+    {
+        "groupCode": "BANU",
+        "groupName": "URZADZENIA BANNER"
+    },
+    {
+        "groupCode": "BARU",
+        "groupName": "OPONY BARUM"
+    },
+    {
+        "groupCode": "BAS",
+        "groupName": "TARCZE I BEBNY HAMULCOWE BAS"
+    },
+    {
+        "groupCode": "BASI",
+        "groupName": "KAMIZELKI"
+    },
+    {
+        "groupCode": "BATE",
+        "groupName": "BATERIE, LATARKI, GADŻETY"
+    },
+    {
+        "groupCode": "BAWE",
+        "groupName": "SKRZYNKI NARZEDZIOWE BAWER"
+    },
+    {
+        "groupCode": "BEAM",
+        "groupName": "AKCESORIA BEAM"
+    },
+    {
+        "groupCode": "BEGA",
+        "groupName": "ZBIORNIKI POWIETRZA BEGA"
+    },
+    {
+        "groupCode": "BEHR",
+        "groupName": "BEHR"
+    },
+    {
+        "groupCode": "BEKO",
+        "groupName": "CHEMIA BEKO"
+    },
+    {
+        "groupCode": "BENK",
+        "groupName": "OPONY BENCHMARK POJAZDY CIEZAROWE"
+    },
+    {
+        "groupCode": "BER",
+        "groupName": "CZESCI ORYGINALNE BERGER"
+    },
+    {
+        "groupCode": "BERA",
+        "groupName": "BERAL"
+    },
+    {
+        "groupCode": "BERG",
+        "groupName": "BERGKRAFT"
+    },
+    {
+        "groupCode": "BERU",
+        "groupName": "ŚWIECE BERU"
+    },
+    {
+        "groupCode": "BF",
+        "groupName": "CZESCI SILNIKOWE BF"
+    },
+    {
+        "groupCode": "BGS",
+        "groupName": "NARZEDZIA BGS"
+    },
+    {
+        "groupCode": "BHP",
+        "groupName": "PRODUKTY BHP - BUTY REKAWICE KURTKI"
+    },
+    {
+        "groupCode": "BIA-",
+        "groupName": "TOWARY TYMCZASOWE BIAŁYSTOK"
+    },
+    {
+        "groupCode": "BICM",
+        "groupName": "BICMA"
+    },
+    {
+        "groupCode": "BIGR",
+        "groupName": "NARZEDZIA BIG RED JACKS"
+    },
+    {
+        "groupCode": "BIZO",
+        "groupName": "TARCZE SPRZEG.-BIZOŃ"
+    },
+    {
+        "groupCode": "BKR",
+        "groupName": "ROLLING"
+    },
+    {
+        "groupCode": "BLAC",
+        "groupName": "BLACKTECH"
+    },
+    {
+        "groupCode": "BLO-",
+        "groupName": "toWARY TYMCZASOWE BŁONIE"
+    },
+    {
+        "groupCode": "BLS-",
+        "groupName": "TOWARY TYMCZASOWE BIELSKO"
+    },
+    {
+        "groupCode": "BMTS",
+        "groupName": "TURBOSPREZARKI BMTS"
+    },
+    {
+        "groupCode": "BOLL",
+        "groupName": "CHEMIA BOLL"
+    },
+    {
+        "groupCode": "BOND",
+        "groupName": "CHEMIA BONDINI"
+    },
+    {
+        "groupCode": "BORE",
+        "groupName": "BOREMAN-OŚWIETLENIE"
+    },
+    {
+        "groupCode": "BORY",
+        "groupName": "PLYNY DO CHLODNIC BORYGO"
+    },
+    {
+        "groupCode": "BOSA",
+        "groupName": "AKUMULATORY BOSCH"
+    },
+    {
+        "groupCode": "BOSM",
+        "groupName": "ZAROWKI BOSMA"
+    },
+    {
+        "groupCode": "BOSO",
+        "groupName": "OPASKI PLASTIKOWE + AKCESORIA"
+    },
+    {
+        "groupCode": "BOZ",
+        "groupName": "CZESCI I AKCESORIA DO PLANDEK"
+    },
+    {
+        "groupCode": "BPW",
+        "groupName": "CZESCI ORYGINALNE BPW"
+    },
+    {
+        "groupCode": "BR",
+        "groupName": "BUTY ROBOCZE PPO"
+    },
+    {
+        "groupCode": "BRAD",
+        "groupName": "OPASKI ZACISKOWE BRADAS"
+    },
+    {
+        "groupCode": "BREK",
+        "groupName": "KLOCKI HAMULCOWE BREMBO"
+    },
+    {
+        "groupCode": "BREM",
+        "groupName": "TARCZE HAMULCOWE BREMBO"
+    },
+    {
+        "groupCode": "BREZ",
+        "groupName": "ZACISKI HAMULCOWE BREMBO"
+    },
+    {
+        "groupCode": "BRI",
+        "groupName": "OPONY BRIDGESTONE"
+    },
+    {
+        "groupCode": "BRIG",
+        "groupName": "BRIGADE"
+    },
+    {
+        "groupCode": "BRIT",
+        "groupName": "BRITAX"
+    },
+    {
+        "groupCode": "BS01",
+        "groupName": "SYSTEMY HAMULCOWE BOSCH"
+    },
+    {
+        "groupCode": "BS02",
+        "groupName": "OSWIETLENIE BOSCH"
+    },
+    {
+        "groupCode": "BS03",
+        "groupName": "ELEMENTY UKLADU ZAPLONOWEGO BOSCH"
+    },
+    {
+        "groupCode": "BS04",
+        "groupName": "SONDY LAMBDA BOSCH"
+    },
+    {
+        "groupCode": "BS05",
+        "groupName": "PRZEPLYWOMIERZE BOSCH"
+    },
+    {
+        "groupCode": "BS06",
+        "groupName": "SYSTEMY ZASILANIA BENZYNA BOSCH"
+    },
+    {
+        "groupCode": "BS07",
+        "groupName": "SWIECE BOSCH"
+    },
+    {
+        "groupCode": "BS08",
+        "groupName": "FILTRY BOSCH"
+    },
+    {
+        "groupCode": "BS09",
+        "groupName": "CZESCI ELEKTRYCZNE BOSCH"
+    },
+    {
+        "groupCode": "BS10",
+        "groupName": "SYSTEMY WYCIERACZEK BOSCH"
+    },
+    {
+        "groupCode": "BS11",
+        "groupName": "SYSTEMY WTRYSKOWE DIESEL BOSCH"
+    },
+    {
+        "groupCode": "BS12",
+        "groupName": "ROZRUSZNIKI I ALTERNATORY BOSCH"
+    },
+    {
+        "groupCode": "BS13",
+        "groupName": "PASKI NAPEDOWE BOSCH"
+    },
+    {
+        "groupCode": "BS17",
+        "groupName": "UKLADY KIEROWNICZE BOSCH"
+    },
+    {
+        "groupCode": "BS21",
+        "groupName": "KLIMATYZACJA BOSCH"
+    },
+    {
+        "groupCode": "BS99",
+        "groupName": "BOSCH POZOSTAŁE"
+    },
+    {
+        "groupCode": "BSWW",
+        "groupName": "NARZEDZIA BOSCH"
+    },
+    {
+        "groupCode": "BUA",
+        "groupName": "ZBIORNIKI POWIETRZA I PALIWA BU"
+    },
+    {
+        "groupCode": "BUDW",
+        "groupName": "BUDWEG ZACISKI HAULCOWE DOSTAWCZE"
+    },
+    {
+        "groupCode": "BW",
+        "groupName": "VISCO BORGWARNER"
+    },
+    {
+        "groupCode": "BYD-",
+        "groupName": "TOWARY TYMCZASOWE BYDGOSZCZ"
+    },
+    {
+        "groupCode": "BYF",
+        "groupName": "BYF"
+    },
+    {
+        "groupCode": "CARA",
+        "groupName": "CHEMIA CARAMBA"
+    },
+    {
+        "groupCode": "CAS",
+        "groupName": "OLEJE CASTROL POZOSTALE"
+    },
+    {
+        "groupCode": "CASC",
+        "groupName": "ALTERNATORY I ROZRUSZNIKI CASCO"
+    },
+    {
+        "groupCode": "CAST",
+        "groupName": "OLEJE CASTROL CIEZAROWE"
+    },
+    {
+        "groupCode": "CB",
+        "groupName": "CB RADIA,RADIA+AKCESORIA ELEKTRYCZNE"
+    },
+    {
+        "groupCode": "CEI",
+        "groupName": "CEI"
+    },
+    {
+        "groupCode": "CHEM",
+        "groupName": "CHEMIA ROZNE"
+    },
+    {
+        "groupCode": "CHLO",
+        "groupName": "CHLODNICE WODY I POWIETRZA"
+    },
+    {
+        "groupCode": "CHLV",
+        "groupName": "CHLODNICE VANCOOLER"
+    },
+    {
+        "groupCode": "COFA",
+        "groupName": "COFAN-NARZEDZIA PROF"
+    },
+    {
+        "groupCode": "COFR",
+        "groupName": "NARZEDZIA,WYPOSAZENIE WARSZTATOW COFRAMA"
+    },
+    {
+        "groupCode": "COJ",
+        "groupName": "COJALI-JALAIR"
+    },
+    {
+        "groupCode": "CON",
+        "groupName": "PASKI CONTITECH"
+    },
+    {
+        "groupCode": "COND",
+        "groupName": "NARZEDZIA CONDOR"
+    },
+    {
+        "groupCode": "CONT",
+        "groupName": "OPONY CONTINENTAL"
+    },
+    {
+        "groupCode": "COS",
+        "groupName": "CZESCI KAROSERYJNE COSPEL"
+    },
+    {
+        "groupCode": "COSI",
+        "groupName": "CZESCI ZAMIENNE COSIBO"
+    },
+    {
+        "groupCode": "COV",
+        "groupName": "CZESCI KAROSERYJNE COVIND"
+    },
+    {
+        "groupCode": "COWE",
+        "groupName": "CZESCI DO OGRZEWAN"
+    },
+    {
+        "groupCode": "CPP",
+        "groupName": "CZUJNIKI POZIOMU PLYNOW"
+    },
+    {
+        "groupCode": "CS",
+        "groupName": "CS"
+    },
+    {
+        "groupCode": "CSN",
+        "groupName": "CSN-WICHMANN-DRĄŻKI"
+    },
+    {
+        "groupCode": "CST",
+        "groupName": "CST-WICHMANN"
+    },
+    {
+        "groupCode": "CT",
+        "groupName": "USZCZELNIACZE CORTECO"
+    },
+    {
+        "groupCode": "CTT",
+        "groupName": "PODUSZKI CONTITECH"
+    },
+    {
+        "groupCode": "CU",
+        "groupName": "PODKŁADKI CU,AL"
+    },
+    {
+        "groupCode": "CUMM",
+        "groupName": "CZESCI CUMMINS"
+    },
+    {
+        "groupCode": "CX",
+        "groupName": "CHEMIA CX"
+    },
+    {
+        "groupCode": "CZ",
+        "groupName": "CZYSCIWA PAPIEROWE, MATERIAŁOWE"
+    },
+    {
+        "groupCode": "CZE-",
+        "groupName": "TOWARY TYMCZASOWE CZESTOCHOWA"
+    },
+    {
+        "groupCode": "CZM",
+        "groupName": "CZESCI METALOWE - OPASKI,WSPORNIKI ITP"
+    },
+    {
+        "groupCode": "D&R",
+        "groupName": "POMPKI SPRYSKIWACZY"
+    },
+    {
+        "groupCode": "DAEW",
+        "groupName": "OPONY DAEWOO"
+    },
+    {
+        "groupCode": "DAF",
+        "groupName": "CZESCI ORYGINALNE DAF"
+    },
+    {
+        "groupCode": "DAI",
+        "groupName": "CZESCI IVECO DAILY"
+    },
+    {
+        "groupCode": "DAK",
+        "groupName": "SKRZYNKI NARZEDZIOWE DAKEN"
+    },
+    {
+        "groupCode": "DAYC",
+        "groupName": "DAYCO"
+    },
+    {
+        "groupCode": "DAYT",
+        "groupName": "OPONY DAYTON"
+    },
+    {
+        "groupCode": "DCK",
+        "groupName": "ELEKTRONARZEDZIA DCK"
+    },
+    {
+        "groupCode": "DEBI",
+        "groupName": "OPONY DEBICA"
+    },
+    {
+        "groupCode": "DEL",
+        "groupName": "DEL - DO USUNIECIA"
+    },
+    {
+        "groupCode": "DELP",
+        "groupName": "DELPHI"
+    },
+    {
+        "groupCode": "DELT",
+        "groupName": "KLUCZE DO KÓŁ-DELTA"
+    },
+    {
+        "groupCode": "DENS",
+        "groupName": "DENSO"
+    },
+    {
+        "groupCode": "DEPO",
+        "groupName": "DEPO"
+    },
+    {
+        "groupCode": "DEX",
+        "groupName": "DEXWAL ROLKI NAPINACZE WYROBY GUMOWE"
+    },
+    {
+        "groupCode": "DG-",
+        "groupName": "TOWARY TYMCZASOWE DĄBROWA GÓRNICZA"
+    },
+    {
+        "groupCode": "DIN",
+        "groupName": "UKLADY WYDECHOWE DINEX"
+    },
+    {
+        "groupCode": "DING",
+        "groupName": "IVECO ZAMIENNIKI"
+    },
+    {
+        "groupCode": "DOB",
+        "groupName": "LAMPY I AKCESORIA DOBMAR"
+    },
+    {
+        "groupCode": "DOL1",
+        "groupName": "ROLKI I NAPINACZE DOLZ"
+    },
+    {
+        "groupCode": "DOLZ",
+        "groupName": "POMPY WODY DOLZ"
+    },
+    {
+        "groupCode": "DOM",
+        "groupName": "DOMAR-BŁOTNIKI"
+    },
+    {
+        "groupCode": "DON",
+        "groupName": "FILTRY DONALDSON"
+    },
+    {
+        "groupCode": "DPF1",
+        "groupName": "AKCESORIA DPF-Uszcz,obejmy,komplety mont"
+    },
+    {
+        "groupCode": "DPH",
+        "groupName": "DPH SIMERINGI"
+    },
+    {
+        "groupCode": "DR",
+        "groupName": "DRAZKI KIEROWNICZE"
+    },
+    {
+        "groupCode": "DRUC",
+        "groupName": "CHEMIA DRUCHEMA"
+    },
+    {
+        "groupCode": "DST",
+        "groupName": "TURBOSPREZARKI DSTURBO REG. BUS"
+    },
+    {
+        "groupCode": "DT",
+        "groupName": "DIESEL TECHNIK"
+    },
+    {
+        "groupCode": "DTAP",
+        "groupName": "CZUJNIKI NOX DTAP"
+    },
+    {
+        "groupCode": "DUN",
+        "groupName": "OPONY DUNLOP"
+    },
+    {
+        "groupCode": "DW",
+        "groupName": "NARZEDZIA DEWALT"
+    },
+    {
+        "groupCode": "DYWA",
+        "groupName": "DYWANIKI GUMOWE FROGUM"
+    },
+    {
+        "groupCode": "EAT1",
+        "groupName": "EATON CZESCI DO SKRZYNI BIEGOW"
+    },
+    {
+        "groupCode": "EATO",
+        "groupName": "EATON SPRZEGLA"
+    },
+    {
+        "groupCode": "EBER",
+        "groupName": "EBERSPAECHER"
+    },
+    {
+        "groupCode": "EBS",
+        "groupName": "EBS-Pneumatyka"
+    },
+    {
+        "groupCode": "EFFI",
+        "groupName": "PODPORY EFFILINE"
+    },
+    {
+        "groupCode": "EGI",
+        "groupName": "EGI-NARZĘDZIA PROFES"
+    },
+    {
+        "groupCode": "EJ",
+        "groupName": "ERICH JAEGER-ELEKTRY"
+    },
+    {
+        "groupCode": "EL",
+        "groupName": "ZAWORY I ELEKTROZAW."
+    },
+    {
+        "groupCode": "ELB-",
+        "groupName": "TOWARY TYMCZASOWE ELBLĄG"
+    },
+    {
+        "groupCode": "ELER",
+        "groupName": "REGENERACJA ELERTE"
+    },
+    {
+        "groupCode": "ELES",
+        "groupName": "ZESTAWY NAPRACZE ZACISKOW ELERTE"
+    },
+    {
+        "groupCode": "ELF",
+        "groupName": "OLEJE I SMARY ELF"
+    },
+    {
+        "groupCode": "ELIT",
+        "groupName": "TABLICE"
+    },
+    {
+        "groupCode": "ELRI",
+        "groupName": "USZCZELKI ELRING"
+    },
+    {
+        "groupCode": "EMA",
+        "groupName": "LAMPY HORPOL"
+    },
+    {
+        "groupCode": "EMIM",
+        "groupName": "MANOMETRY EMET-IMPEX"
+    },
+    {
+        "groupCode": "EMIT",
+        "groupName": "EMITEC"
+    },
+    {
+        "groupCode": "EMME",
+        "groupName": "EMMERRE"
+    },
+    {
+        "groupCode": "ENA",
+        "groupName": "ENA"
+    },
+    {
+        "groupCode": "ENE",
+        "groupName": "ENERGIZER"
+    },
+    {
+        "groupCode": "EOAB",
+        "groupName": "ELEMENTY OBSLUGI AD-BLUE"
+    },
+    {
+        "groupCode": "EPW",
+        "groupName": "ELEMENTY PNEUMAT. WARSZTATOWEJ AIRPRESS"
+    },
+    {
+        "groupCode": "ERA",
+        "groupName": "ERA"
+    },
+    {
+        "groupCode": "ERDO",
+        "groupName": "PRZEWODY WYSOKIEGO CISNIENIA"
+    },
+    {
+        "groupCode": "ERMA",
+        "groupName": "ERMAX"
+    },
+    {
+        "groupCode": "ERT",
+        "groupName": "ZESTAWY DO ZACISKOW HAMULCOWYCH BUS"
+    },
+    {
+        "groupCode": "ETN",
+        "groupName": "Hydraulika"
+    },
+    {
+        "groupCode": "EURO",
+        "groupName": "EURORICAMBI"
+    },
+    {
+        "groupCode": "EUTR",
+        "groupName": "EUROTRADING"
+    },
+    {
+        "groupCode": "EVER",
+        "groupName": "EVER BRIGHT"
+    },
+    {
+        "groupCode": "EX",
+        "groupName": "FILTRY EXMOT"
+    },
+    {
+        "groupCode": "EXID",
+        "groupName": "AKUMULATORY EXIDE / CENTRA"
+    },
+    {
+        "groupCode": "EXIT",
+        "groupName": "UKLADY WYDECHOWE EXIT"
+    },
+    {
+        "groupCode": "EXP+",
+        "groupName": "CHEMIA EXPERT+"
+    },
+    {
+        "groupCode": "EXPO",
+        "groupName": "EXPOM"
+    },
+    {
+        "groupCode": "EZN",
+        "groupName": "ELEMENTY ZABUDOWY NACZEP"
+    },
+    {
+        "groupCode": "FA1",
+        "groupName": "ZESTAWY MONTAZOWE"
+    },
+    {
+        "groupCode": "FABR",
+        "groupName": "OSWIETLENIE FABRILCAR BY ASPOCK"
+    },
+    {
+        "groupCode": "FAE",
+        "groupName": "FAE CZUJNIKI"
+    },
+    {
+        "groupCode": "FAG",
+        "groupName": "ŁOŻYSKA FAG"
+    },
+    {
+        "groupCode": "FAGU",
+        "groupName": "FAGUMIT-przewody"
+    },
+    {
+        "groupCode": "FALK",
+        "groupName": "OPONY FALKEN"
+    },
+    {
+        "groupCode": "FANG",
+        "groupName": "SZCZEKI H-CA"
+    },
+    {
+        "groupCode": "FARM",
+        "groupName": "FARMA KORKI PALIWA"
+    },
+    {
+        "groupCode": "FAS",
+        "groupName": "CHEMIA FAST ORANGE"
+    },
+    {
+        "groupCode": "FAST",
+        "groupName": "CZESCI SAMOCHODY DOSTAWCZE"
+    },
+    {
+        "groupCode": "FEBI",
+        "groupName": "FEBI"
+    },
+    {
+        "groupCode": "FERO",
+        "groupName": "TARCZE I KLOCKI HAMULCOWE FERODO"
+    },
+    {
+        "groupCode": "FERS",
+        "groupName": "ŁOŻYSKA FERSA"
+    },
+    {
+        "groupCode": "FG",
+        "groupName": "KLOCKI HAMULCOWE FOMAR GRAND"
+    },
+    {
+        "groupCode": "FIAL",
+        "groupName": "CZESCI ORYGINALNE FIAT LCV/BUS"
+    },
+    {
+        "groupCode": "FIAT",
+        "groupName": "CZESCI ORYGINALNE FIAT"
+    },
+    {
+        "groupCode": "FIFT",
+        "groupName": "EUROLITES FIFT LEART"
+    },
+    {
+        "groupCode": "FIR",
+        "groupName": "OPONY FIRESTONE"
+    },
+    {
+        "groupCode": "FIRE",
+        "groupName": "FIRESTONE"
+    },
+    {
+        "groupCode": "FISP",
+        "groupName": "CZUJNIKI PALIWA"
+    },
+    {
+        "groupCode": "FK",
+        "groupName": "FILTRY KABINOWE FK"
+    },
+    {
+        "groupCode": "FLE",
+        "groupName": "FILTRY FLEETGUARD"
+    },
+    {
+        "groupCode": "FM",
+        "groupName": "FEDERAL-MOGUL"
+    },
+    {
+        "groupCode": "FMA",
+        "groupName": "FAN MARKET"
+    },
+    {
+        "groupCode": "FNZA",
+        "groupName": "OPONY FIRENZA"
+    },
+    {
+        "groupCode": "FOEN",
+        "groupName": "PERFUMY DO WNETRZ FOEN"
+    },
+    {
+        "groupCode": "FOL",
+        "groupName": "FOLIE STRECH U203"
+    },
+    {
+        "groupCode": "FOR",
+        "groupName": "ODCIAGI LANCUCHOWE FORANKRA"
+    },
+    {
+        "groupCode": "FORC",
+        "groupName": "CHEMIA FORCH"
+    },
+    {
+        "groupCode": "FORD",
+        "groupName": "CZESCI ORYGINALNE FORD"
+    },
+    {
+        "groupCode": "FORT",
+        "groupName": "CZESCI ORYGINALNE FORD TRUCK"
+    },
+    {
+        "groupCode": "FR",
+        "groupName": "LAMPY FRISTOM"
+    },
+    {
+        "groupCode": "FRA1",
+        "groupName": "AKCESORIA SAMOCHODOWE"
+    },
+    {
+        "groupCode": "FREN",
+        "groupName": "TARCZE HAMULCOWE FRENBU"
+    },
+    {
+        "groupCode": "FRUE",
+        "groupName": "FRUEHAUF,TRAILOR"
+    },
+    {
+        "groupCode": "FRYD",
+        "groupName": "POKROWCE SAMOCHODOWE DOSTAWCZE"
+    },
+    {
+        "groupCode": "FTE",
+        "groupName": "POMPKI SPRZ.FTE-FAG-VALEO"
+    },
+    {
+        "groupCode": "FUCH",
+        "groupName": "OLEJE I SMARY FUCHS"
+    },
+    {
+        "groupCode": "FULD",
+        "groupName": "OPONY FULDA"
+    },
+    {
+        "groupCode": "GAB",
+        "groupName": "GABRA-LUSTERKA"
+    },
+    {
+        "groupCode": "GAD-",
+        "groupName": "TOWARY TYMCZASOWE GADKI"
+    },
+    {
+        "groupCode": "GARR",
+        "groupName": "TURBOSPREZARKI GARRETT"
+    },
+    {
+        "groupCode": "GAT1",
+        "groupName": "PRZEWODY UKLADU CHLODZENIA GATES"
+    },
+    {
+        "groupCode": "GATE",
+        "groupName": "GATES"
+    },
+    {
+        "groupCode": "GDE",
+        "groupName": "OPONY GOODRIDE"
+    },
+    {
+        "groupCode": "GEBA",
+        "groupName": "POMPY WODY GEBA-AUTOTEILE"
+    },
+    {
+        "groupCode": "GENI",
+        "groupName": "GENISIO-KPL.NAPR.ZWR"
+    },
+    {
+        "groupCode": "GF",
+        "groupName": "GF-SIODLA"
+    },
+    {
+        "groupCode": "GIG",
+        "groupName": "CZESCI ORYGINALNE GIGANT"
+    },
+    {
+        "groupCode": "GIZA",
+        "groupName": "POKROWCE,PÓŁKI,DYWAN"
+    },
+    {
+        "groupCode": "GLIC",
+        "groupName": "CHEMIA GLICAR"
+    },
+    {
+        "groupCode": "GLYC",
+        "groupName": "CZESCI SILNIKOWE GLYCO"
+    },
+    {
+        "groupCode": "GLYS",
+        "groupName": "PLYNY DO CHLODNIC GLYSANTIN"
+    },
+    {
+        "groupCode": "GMAK",
+        "groupName": "LAMPY-GMAK"
+    },
+    {
+        "groupCode": "GOET",
+        "groupName": "CZESCI SILNIKOWE GOETZE"
+    },
+    {
+        "groupCode": "GOLD",
+        "groupName": "ZAROWKI GOLDEN"
+    },
+    {
+        "groupCode": "GOOD",
+        "groupName": "OPONY GOOD-YEAR"
+    },
+    {
+        "groupCode": "GRAF",
+        "groupName": "CHEMIA GRAFEN"
+    },
+    {
+        "groupCode": "GRAM",
+        "groupName": "CZESCI DO FOTELI GRAMMER"
+    },
+    {
+        "groupCode": "GRAU",
+        "groupName": "GRAU"
+    },
+    {
+        "groupCode": "GRO",
+        "groupName": "WTRYSKIWACZE REGENEROWANE"
+    },
+    {
+        "groupCode": "GRO1",
+        "groupName": "ACESORIA GRODZKI"
+    },
+    {
+        "groupCode": "GULF",
+        "groupName": "OLEJE GULF"
+    },
+    {
+        "groupCode": "GUME",
+        "groupName": "GUMET"
+    },
+    {
+        "groupCode": "GWP-",
+        "groupName": "TOWARY TYMCZASOWE GORZOW"
+    },
+    {
+        "groupCode": "H1",
+        "groupName": "HURT SPEC"
+    },
+    {
+        "groupCode": "HAAC",
+        "groupName": "HAACON"
+    },
+    {
+        "groupCode": "HALD",
+        "groupName": "HALDEX-PNEUMATYKA"
+    },
+    {
+        "groupCode": "HANK",
+        "groupName": "OPONY HANKOOK"
+    },
+    {
+        "groupCode": "HANL",
+        "groupName": "HANLIN-REFLEKTORY I LAMPY"
+    },
+    {
+        "groupCode": "HAZE",
+        "groupName": "NARZEDZIA HAZET"
+    },
+    {
+        "groupCode": "HC1",
+        "groupName": "CZESCI DO WIND AMA"
+    },
+    {
+        "groupCode": "HC10",
+        "groupName": "CZESCI DO WIND ZEPRO"
+    },
+    {
+        "groupCode": "HC2",
+        "groupName": "CZESCI DO WIND ANTEO"
+    },
+    {
+        "groupCode": "HC3",
+        "groupName": "CZESCI DO WIND BAR CARGOLIFT"
+    },
+    {
+        "groupCode": "HC4",
+        "groupName": "CZESCI DO WIND BEHRENS EUROLIFT"
+    },
+    {
+        "groupCode": "HC5",
+        "groupName": "CZESCI DO WIND DAUTEL"
+    },
+    {
+        "groupCode": "HC6",
+        "groupName": "CZESCI DO WIND DHOLLANDIA"
+    },
+    {
+        "groupCode": "HC7",
+        "groupName": "CZESCI DO WIND MBB PALFINGER"
+    },
+    {
+        "groupCode": "HC8",
+        "groupName": "CZESCI DO WIND SORENSEN"
+    },
+    {
+        "groupCode": "HC9",
+        "groupName": "CZESCI I OSPRZET UNIWERSALNY DO WIND"
+    },
+    {
+        "groupCode": "HCC",
+        "groupName": "ALTERNATORY I ROZRUSZNIKI HC CARGO"
+    },
+    {
+        "groupCode": "HE",
+        "groupName": "AKCESORIA HELLA"
+    },
+    {
+        "groupCode": "HE1",
+        "groupName": "BEHR HELLA SERVICE"
+    },
+    {
+        "groupCode": "HE2",
+        "groupName": "ALTERNATORY I ROZRUSZNIKI HELLA"
+    },
+    {
+        "groupCode": "HE3",
+        "groupName": "ELEKTRYKA/ELEKTRONIKA HELLA"
+    },
+    {
+        "groupCode": "HE4",
+        "groupName": "LUSTRA HELLA"
+    },
+    {
+        "groupCode": "HE5",
+        "groupName": "OŚWIETLENIE HELLA"
+    },
+    {
+        "groupCode": "HE6",
+        "groupName": "WYCIERACZKI HELLA"
+    },
+    {
+        "groupCode": "HE7",
+        "groupName": "ZAROWKI HELLA"
+    },
+    {
+        "groupCode": "HE8",
+        "groupName": "POZOSTAŁE HELLA"
+    },
+    {
+        "groupCode": "HE9",
+        "groupName": "TERMOSTATY"
+    },
+    {
+        "groupCode": "HEKO",
+        "groupName": "OWIEWKI DO SZYB HEKO"
+    },
+    {
+        "groupCode": "HENG",
+        "groupName": "FILTRY HENGST"
+    },
+    {
+        "groupCode": "HERT",
+        "groupName": "ELEKTRYKA/ELEKTRONIKA HERTH+BUSS"
+    },
+    {
+        "groupCode": "HIDR",
+        "groupName": "POMPY HYDRAULICZNE HIDROMAS"
+    },
+    {
+        "groupCode": "HIFI",
+        "groupName": "FILTRY HIFI FILTER"
+    },
+    {
+        "groupCode": "HIGH",
+        "groupName": "CHLODNICE WODY HIGHWAY"
+    },
+    {
+        "groupCode": "HOBI",
+        "groupName": "HOBI UKLAD WYDECHOWY/ZBIORNIKI POWIETRZA"
+    },
+    {
+        "groupCode": "HOLS",
+        "groupName": "HOLSTE-ŚR.CZYSTOŚCI"
+    },
+    {
+        "groupCode": "HOLT",
+        "groupName": "CHEMIA HOLTS"
+    },
+    {
+        "groupCode": "HPLA",
+        "groupName": "LATY DO NAPRAWY PLANDEK HPLAST"
+    },
+    {
+        "groupCode": "HUBB",
+        "groupName": "ŁOŻYSKA HUBBER"
+    },
+    {
+        "groupCode": "HUT",
+        "groupName": "HUTCHINSON"
+    },
+    {
+        "groupCode": "HYDH",
+        "groupName": "SILOWNIKI HYDRAULICZNE SKRETU KOL"
+    },
+    {
+        "groupCode": "HYVA",
+        "groupName": "HYDRAULIKA HYVA"
+    },
+    {
+        "groupCode": "IGEL",
+        "groupName": "PRZEWODY IGIELITOWE"
+    },
+    {
+        "groupCode": "INA",
+        "groupName": "ROLKI,NAPINACZE,ŁOŻYSKA IGIEŁKOWE"
+    },
+    {
+        "groupCode": "INO-",
+        "groupName": "TOWARY TYMCZASOWE INOWROCLAW"
+    },
+    {
+        "groupCode": "ISRI",
+        "groupName": "CZESCI DO FOTELI ISRI"
+    },
+    {
+        "groupCode": "IVEC",
+        "groupName": "CZESCI ORYGINALNE IVECO"
+    },
+    {
+        "groupCode": "IVLC",
+        "groupName": "CZESCI ORYGINALNE IVECO LCV/BUS"
+    },
+    {
+        "groupCode": "IZNS",
+        "groupName": "SRUBY DO KOL I STRZEMIONA IZNS IŁAWA"
+    },
+    {
+        "groupCode": "JALT",
+        "groupName": "Testery Diag.Jaltest + Akcesoria"
+    },
+    {
+        "groupCode": "JAS-",
+        "groupName": "TOWARY TYMCZASOWE Jastrzebie"
+    },
+    {
+        "groupCode": "JASL",
+        "groupName": "OLEJE JASOL"
+    },
+    {
+        "groupCode": "JASS",
+        "groupName": "KOMPRESORY KLIMATYZA"
+    },
+    {
+        "groupCode": "JCB",
+        "groupName": "JCB"
+    },
+    {
+        "groupCode": "JCBN",
+        "groupName": "NARZĘDZIA JCB"
+    },
+    {
+        "groupCode": "JCBO",
+        "groupName": "OLEJE I SMARY JCB"
+    },
+    {
+        "groupCode": "JEL-",
+        "groupName": "TOWARY TYMCZASOWE JELENIA GÓRA"
+    },
+    {
+        "groupCode": "JELC",
+        "groupName": "CZESCI JELCZ"
+    },
+    {
+        "groupCode": "JG",
+        "groupName": "JOHN GUEST-ZŁĄCZKI,TEKALAN"
+    },
+    {
+        "groupCode": "JGL",
+        "groupName": "LAMPY ROBOCZE DIODOW"
+    },
+    {
+        "groupCode": "JON",
+        "groupName": "JONESCO"
+    },
+    {
+        "groupCode": "JOST",
+        "groupName": "JOST"
+    },
+    {
+        "groupCode": "JUBI",
+        "groupName": "OPASKI ZACISKOWE JUBILEE"
+    },
+    {
+        "groupCode": "JUCA",
+        "groupName": "LAMPY BŁYSKOWE-JUCAR"
+    },
+    {
+        "groupCode": "JURA",
+        "groupName": "JURATEK"
+    },
+    {
+        "groupCode": "JURI",
+        "groupName": "TARCZE I KLOCKI HAMULCOWE JURID"
+    },
+    {
+        "groupCode": "JUST",
+        "groupName": "SKRZYNKI NARZEDZIOWE JUST"
+    },
+    {
+        "groupCode": "K2",
+        "groupName": "CHEMIA K2"
+    },
+    {
+        "groupCode": "K4",
+        "groupName": "PREPARATY-K4"
+    },
+    {
+        "groupCode": "KABB",
+        "groupName": "OPONY KABAT BIEŻNIKOWANE CIEZAROWE"
+    },
+    {
+        "groupCode": "KABD",
+        "groupName": "DETKI I OCHRANIACZE DO OPON"
+    },
+    {
+        "groupCode": "KABP",
+        "groupName": "OPONY KABAT ROLNICZE, PRZEMYSLOWE"
+    },
+    {
+        "groupCode": "KAER",
+        "groupName": "KARCHER-URZADZENIA I AKCESORIA"
+    },
+    {
+        "groupCode": "KAG",
+        "groupName": "KAGER"
+    },
+    {
+        "groupCode": "KAJO",
+        "groupName": "SMARY KAJO"
+    },
+    {
+        "groupCode": "KAL-",
+        "groupName": "TOWARY TYMCZASOWE KALISZ"
+    },
+    {
+        "groupCode": "KALE",
+        "groupName": "UKLAD CHLODZENIA KALE AUTO RADIATOR"
+    },
+    {
+        "groupCode": "KAMA",
+        "groupName": "CZESCI KAMAZ"
+    },
+    {
+        "groupCode": "KAME",
+        "groupName": "WALKI ROZRZADU KAMEKS"
+    },
+    {
+        "groupCode": "KAMK",
+        "groupName": "KAMOKA CZESCI"
+    },
+    {
+        "groupCode": "KAMR",
+        "groupName": "LAMPY I AKCESORIA ELEKTRYCZNE"
+    },
+    {
+        "groupCode": "KANC",
+        "groupName": "KANCA-PODP.WALU,SILO"
+    },
+    {
+        "groupCode": "KANI",
+        "groupName": "KANISTRY PLASTIKOWE"
+    },
+    {
+        "groupCode": "KART",
+        "groupName": "KARTONY U201"
+    },
+    {
+        "groupCode": "KDAF",
+        "groupName": "KAROSERIA DAF - POZOSTAŁE"
+    },
+    {
+        "groupCode": "KEE",
+        "groupName": "LAMPY I KAROS.KOCHOU"
+    },
+    {
+        "groupCode": "KEL",
+        "groupName": "SYGNALY DZWIEKOWY KEL-MET"
+    },
+    {
+        "groupCode": "KENI",
+        "groupName": "KORKI I KLAMKI-KENI"
+    },
+    {
+        "groupCode": "KENT",
+        "groupName": "KORKI PALIWA I INNE KENT"
+    },
+    {
+        "groupCode": "KEP-",
+        "groupName": "TOWARY TYMCZASOWE KEPNO"
+    },
+    {
+        "groupCode": "KF",
+        "groupName": "KLOCKI FOMAR"
+    },
+    {
+        "groupCode": "KH",
+        "groupName": "KAHVECI PLASTIKI"
+    },
+    {
+        "groupCode": "KIE-",
+        "groupName": "TOWARY TYMCZASOWE KIELCE"
+    },
+    {
+        "groupCode": "KING",
+        "groupName": "NARZEDZIA KING-TONY"
+    },
+    {
+        "groupCode": "KISP",
+        "groupName": "ZBIORNIKI ADBLUE KINGSPAN"
+    },
+    {
+        "groupCode": "KIST",
+        "groupName": "KISTENBERG - SYSTEMY PRZECHOWYWANIA"
+    },
+    {
+        "groupCode": "KKK",
+        "groupName": "TURBOSPREZARKI KKK-BORGWARNER"
+    },
+    {
+        "groupCode": "KLEB",
+        "groupName": "OPONY KLEBER"
+    },
+    {
+        "groupCode": "KLEE",
+        "groupName": "CHEMIA KLEEN FLO"
+    },
+    {
+        "groupCode": "KLEM",
+        "groupName": "KLEMY AKUMULATOROWE"
+    },
+    {
+        "groupCode": "KLGR",
+        "groupName": "CZESCI KAROSERYJNE AUTOBUSY"
+    },
+    {
+        "groupCode": "KM",
+        "groupName": "KM-SPRZĘGŁA I INNE"
+    },
+    {
+        "groupCode": "KMAN",
+        "groupName": "KAROSERIA MAN - POZOSTAŁE"
+    },
+    {
+        "groupCode": "KMB",
+        "groupName": "KAROSERIA MERCEDES - POZOSTAŁE"
+    },
+    {
+        "groupCode": "KMR",
+        "groupName": "PRZEWODY"
+    },
+    {
+        "groupCode": "KN",
+        "groupName": "KNORR-PNEUMATYKA"
+    },
+    {
+        "groupCode": "KNSB",
+        "groupName": "PRZEWODY SILNIKOWE KONSEB"
+    },
+    {
+        "groupCode": "KNT",
+        "groupName": "KNT-TOWAR TYMCZASOWY NOWY TARG"
+    },
+    {
+        "groupCode": "KOEG",
+        "groupName": "CZESCI ORYGINALNE KOGEL"
+    },
+    {
+        "groupCode": "KOM",
+        "groupName": "KOMETAL"
+    },
+    {
+        "groupCode": "KOMT",
+        "groupName": "OKŁADZINY NIETYPOWE-PREMIUM I NITY"
+    },
+    {
+        "groupCode": "KON-",
+        "groupName": "TOWARY TYMCZASOWE KONIN"
+    },
+    {
+        "groupCode": "KONG",
+        "groupName": "KONGSBERG"
+    },
+    {
+        "groupCode": "KOR",
+        "groupName": "CZESCI DO ZACZEPOW"
+    },
+    {
+        "groupCode": "KORM",
+        "groupName": "OPONY KORMORAN"
+    },
+    {
+        "groupCode": "KOSK",
+        "groupName": "SKLEJKI ANTYPOSLIZGOWE KOSKISEN"
+    },
+    {
+        "groupCode": "KPL",
+        "groupName": "KPL.NAPR.ZAWORÓW PN."
+    },
+    {
+        "groupCode": "KPM",
+        "groupName": "CZESCI SKRZYNI BIEGOW K.P.M. RICAMBI"
+    },
+    {
+        "groupCode": "KR",
+        "groupName": "KABLE ROZRUCHOWE"
+    },
+    {
+        "groupCode": "KRA-",
+        "groupName": "TOWARY TYMCZASOWe KRAKOW"
+    },
+    {
+        "groupCode": "KRIO",
+        "groupName": "KRIOS-KLIMATYZACJE"
+    },
+    {
+        "groupCode": "KRO-",
+        "groupName": "TOWARY TYMCZASOWE KROSNO"
+    },
+    {
+        "groupCode": "KRON",
+        "groupName": "CZESCI ORYGINALNE KRONE"
+    },
+    {
+        "groupCode": "KROS",
+        "groupName": "SPREZYNY GAZOWE FA KROSNO"
+    },
+    {
+        "groupCode": "KRUR",
+        "groupName": "KLUCZE RUROWE I INNE"
+    },
+    {
+        "groupCode": "KRVI",
+        "groupName": "KAROSERIA RVI - POZOSTAŁE"
+    },
+    {
+        "groupCode": "KS",
+        "groupName": "CZESCI SILNIKOWE KOLBENSCHMIDT"
+    },
+    {
+        "groupCode": "KSCA",
+        "groupName": "KAROSERIA SCANIA - POZOSTAŁE"
+    },
+    {
+        "groupCode": "KTF-",
+        "groupName": "TOWARY TYMCZASOWE KATOWICE FOLTA"
+    },
+    {
+        "groupCode": "KTW-",
+        "groupName": "TOWARY TYMCZASOWE KATOWICE"
+    },
+    {
+        "groupCode": "KUP",
+        "groupName": "KUPCZYK KOMPRES PROS"
+    },
+    {
+        "groupCode": "KURT",
+        "groupName": "PIASTY KOLA KURTSAN"
+    },
+    {
+        "groupCode": "KV",
+        "groupName": "CZESCI PODWOZIA"
+    },
+    {
+        "groupCode": "KVOL",
+        "groupName": "KAROSERIA VOLVO - POZOSTAŁE"
+    },
+    {
+        "groupCode": "KW",
+        "groupName": "KRZYŻAKI WAŁU"
+    },
+    {
+        "groupCode": "KXY",
+        "groupName": "KROSNO DO WYPRZEDAŻY"
+    },
+    {
+        "groupCode": "LAGO",
+        "groupName": "ZABEZPIECZENIA WLEWU PALIWA"
+    },
+    {
+        "groupCode": "LAMI",
+        "groupName": "LAMIRO-CZĘŚCI KAROSE"
+    },
+    {
+        "groupCode": "LAMP",
+        "groupName": "AKCESORIA LAMPA"
+    },
+    {
+        "groupCode": "LASO",
+        "groupName": "LASO"
+    },
+    {
+        "groupCode": "LEDA",
+        "groupName": "Led Autolamps"
+    },
+    {
+        "groupCode": "LEM",
+        "groupName": "URZADZENIA ROZRUCHOWE LEMANIA"
+    },
+    {
+        "groupCode": "LEMA",
+        "groupName": "USZCZELKI LEMA"
+    },
+    {
+        "groupCode": "LENA",
+        "groupName": "LAMPY WARSZTATOWE PRZEDLUZACZE LATARKI"
+    },
+    {
+        "groupCode": "LEY",
+        "groupName": "LEYLAND PRZEWODY SILIKONOWE"
+    },
+    {
+        "groupCode": "LHP",
+        "groupName": "LUK POMPY WSPOMAGANIA"
+    },
+    {
+        "groupCode": "LIAZ",
+        "groupName": "CZESCI LIAZ"
+    },
+    {
+        "groupCode": "LIDO",
+        "groupName": "PASTY LIDO"
+    },
+    {
+        "groupCode": "LIN",
+        "groupName": "LINKI HAMULCOWE LINEX DOSTAWCZE BUS"
+    },
+    {
+        "groupCode": "LINO",
+        "groupName": "USZCZELKI DO NACZEP"
+    },
+    {
+        "groupCode": "LIPE",
+        "groupName": "SPRZEGLA LIPE"
+    },
+    {
+        "groupCode": "LIWA",
+        "groupName": "Hydraulika silowa Liwa"
+    },
+    {
+        "groupCode": "LM",
+        "groupName": "OLEJE LIQUI MOLY"
+    },
+    {
+        "groupCode": "LMI",
+        "groupName": "LEMFORDER"
+    },
+    {
+        "groupCode": "LOAD",
+        "groupName": "LOAD-LOK"
+    },
+    {
+        "groupCode": "LOD-",
+        "groupName": "TOWARY TYMCZASOWE ŁÓDŹ"
+    },
+    {
+        "groupCode": "LOKH",
+        "groupName": "KLINY POD KOLA I CZESCI PLASTIKOWE LOKHE"
+    },
+    {
+        "groupCode": "LOTO",
+        "groupName": "OLEJE I SMARY LOTOS"
+    },
+    {
+        "groupCode": "LOZK",
+        "groupName": "ŁOŻYSKA MTX"
+    },
+    {
+        "groupCode": "LS",
+        "groupName": "ŁAŃCUCHY ŚNIEŻNE"
+    },
+    {
+        "groupCode": "LUB",
+        "groupName": "FILTRY LUBERFINER"
+    },
+    {
+        "groupCode": "LUK",
+        "groupName": "LUK SPRZEGLA"
+    },
+    {
+        "groupCode": "LUKZ",
+        "groupName": "LUK ZAWIESZENIE BUS"
+    },
+    {
+        "groupCode": "LUM",
+        "groupName": "KLOCKI I OKŁADZINY LUMAG"
+    },
+    {
+        "groupCode": "LUST",
+        "groupName": "LUSTERKA-TANGDE"
+    },
+    {
+        "groupCode": "LW",
+        "groupName": "LAMPY WARSZTATOWE"
+    },
+    {
+        "groupCode": "LZ",
+        "groupName": "ŁOBEZ-SILENBLOKI"
+    },
+    {
+        "groupCode": "M",
+        "groupName": "USZCZELKI SKRZYNI BIEGOW"
+    },
+    {
+        "groupCode": "MA",
+        "groupName": "MA PROFESSIONAL MOJE AUTO"
+    },
+    {
+        "groupCode": "MACC",
+        "groupName": "AKCESORIA ELEKTRYCZNE MACCHI"
+    },
+    {
+        "groupCode": "MAH1",
+        "groupName": "FILTRY MAHLE-KNECHT"
+    },
+    {
+        "groupCode": "MAH2",
+        "groupName": "CZESCI SILNIKOWE MAHLE"
+    },
+    {
+        "groupCode": "MAH3",
+        "groupName": "TURBOSPREZARKI MAHLE"
+    },
+    {
+        "groupCode": "MAH4",
+        "groupName": "ALTERNATORY I ROZRUSZNIKI MAHLE"
+    },
+    {
+        "groupCode": "MAH5",
+        "groupName": "TERMOSTATY MAHLE"
+    },
+    {
+        "groupCode": "MAH6",
+        "groupName": "CHLODNICE WODY MAHLE"
+    },
+    {
+        "groupCode": "MAH7",
+        "groupName": "CHLODNICE POWIETRZA MAHLE"
+    },
+    {
+        "groupCode": "MAH8",
+        "groupName": "CHLODNICE OLEJU MAHLE"
+    },
+    {
+        "groupCode": "MAH9",
+        "groupName": "VISCO MAHLE"
+    },
+    {
+        "groupCode": "MAHA",
+        "groupName": "ZBIORNIKI WYROWNAWCZE MAHLE"
+    },
+    {
+        "groupCode": "MAHB",
+        "groupName": "SPREZARKI KLIMATYZACJI MAHLE"
+    },
+    {
+        "groupCode": "MAHC",
+        "groupName": "CHLODNICE KLIMATYZACJI MAHLE"
+    },
+    {
+        "groupCode": "MAHD",
+        "groupName": "PAROWNIKI KLIMATYZACJI MAHLE"
+    },
+    {
+        "groupCode": "MAHE",
+        "groupName": "OSUSZACZE KLIMATYZACJI MAHLE"
+    },
+    {
+        "groupCode": "MAHF",
+        "groupName": "SILNIKI DMUCHAWY MAHLE"
+    },
+    {
+        "groupCode": "MAHG",
+        "groupName": "NAGRZEWNICE MAHLE"
+    },
+    {
+        "groupCode": "MAHH",
+        "groupName": "RECYRKULATORY SPALIN MAHLE"
+    },
+    {
+        "groupCode": "MAHI",
+        "groupName": "KLIMATYZACJA MAHLE"
+    },
+    {
+        "groupCode": "MAHJ",
+        "groupName": "ZAWORY NAGRZEWNICY MAHLE"
+    },
+    {
+        "groupCode": "MAHK",
+        "groupName": "WENTYLATORY SILNIKA MAHLE"
+    },
+    {
+        "groupCode": "MAKI",
+        "groupName": "MAKITA"
+    },
+    {
+        "groupCode": "MAN",
+        "groupName": "CZESCI ORYGINALNE MAN"
+    },
+    {
+        "groupCode": "MAN2",
+        "groupName": "CHEMIA SAMOCHODOWA MANNOL"
+    },
+    {
+        "groupCode": "MANN",
+        "groupName": "OLEJE MANNOL"
+    },
+    {
+        "groupCode": "MARK",
+        "groupName": "MARKETING"
+    },
+    {
+        "groupCode": "MARS",
+        "groupName": "OSWIETLENIE MARS TECH"
+    },
+    {
+        "groupCode": "MASI",
+        "groupName": "MASIERO SKRZ.BIEGOW"
+    },
+    {
+        "groupCode": "MATA",
+        "groupName": "OPONY MATADOR"
+    },
+    {
+        "groupCode": "MAXE",
+        "groupName": "SPRZEGLA MAXEEN"
+    },
+    {
+        "groupCode": "MB",
+        "groupName": "CZESCI ORYGINALNE MB"
+    },
+    {
+        "groupCode": "MBLC",
+        "groupName": "CZESCI MERCEDES LCV/BUS"
+    },
+    {
+        "groupCode": "MBPN",
+        "groupName": "MB-PNEUMATYKA"
+    },
+    {
+        "groupCode": "MCM",
+        "groupName": "AKCESORIA MCM"
+    },
+    {
+        "groupCode": "MECD",
+        "groupName": "CZESCI SILNIKOWE MEC DIESEL"
+    },
+    {
+        "groupCode": "MEI",
+        "groupName": "DZWIGNIE ROZPIERAKA - MEI"
+    },
+    {
+        "groupCode": "MEKR",
+        "groupName": "MEKRA"
+    },
+    {
+        "groupCode": "MERA",
+        "groupName": "TERMOSTATY MERA"
+    },
+    {
+        "groupCode": "MERI",
+        "groupName": "MERITOR"
+    },
+    {
+        "groupCode": "META",
+        "groupName": "METABO"
+    },
+    {
+        "groupCode": "MGK",
+        "groupName": "ŁOŻYSKA MGK"
+    },
+    {
+        "groupCode": "MICH",
+        "groupName": "OPONY MICHELIN"
+    },
+    {
+        "groupCode": "MILW",
+        "groupName": "ELEKTRONARZEDZIA MILWAUKEE"
+    },
+    {
+        "groupCode": "MIT",
+        "groupName": "ALTERNATORY I ROZRUSZNIKI MITSUBISHI"
+    },
+    {
+        "groupCode": "MKS",
+        "groupName": "CZESCI JAPONSKIE OE JAPAN DOSTAWCZE"
+    },
+    {
+        "groupCode": "MM",
+        "groupName": "MAJORSEL"
+    },
+    {
+        "groupCode": "MMAR",
+        "groupName": "MAGNETTI MARELLI"
+    },
+    {
+        "groupCode": "MNP",
+        "groupName": "MTX-NARZEDZIA PNEUMATYCZNE"
+    },
+    {
+        "groupCode": "MOB",
+        "groupName": "CHEMIA MOBILER"
+    },
+    {
+        "groupCode": "MOJE",
+        "groupName": "CHEMIA MOJE AUTO"
+    },
+    {
+        "groupCode": "MOLU",
+        "groupName": "MISKI OLEJU TRUCK PLAST"
+    },
+    {
+        "groupCode": "MON",
+        "groupName": "MONARK"
+    },
+    {
+        "groupCode": "MONR",
+        "groupName": "AMORTYZATORY PODUSZKI MONROE"
+    },
+    {
+        "groupCode": "MOS",
+        "groupName": "MOSKITIERY DO OKIEN"
+    },
+    {
+        "groupCode": "MOSU",
+        "groupName": "ZAWIESZENIE MONROE"
+    },
+    {
+        "groupCode": "MOT",
+        "groupName": "OLEJE MOTUL"
+    },
+    {
+        "groupCode": "MOTO",
+        "groupName": "SPREZARKI I CZESCI SPREZAREK"
+    },
+    {
+        "groupCode": "MP",
+        "groupName": "TURBOSPREZARKI MASTER POWER"
+    },
+    {
+        "groupCode": "MTEC",
+        "groupName": "M-TECH-LAMPY"
+    },
+    {
+        "groupCode": "MTPL",
+        "groupName": "MOTORPEL - CZESCI SILNIKOWE"
+    },
+    {
+        "groupCode": "MTX0",
+        "groupName": "REKAWICE NITRYLOWE MTX"
+    },
+    {
+        "groupCode": "MTX1",
+        "groupName": "FILTRY POWIETRZA MTX"
+    },
+    {
+        "groupCode": "MTX2",
+        "groupName": "FILTRY KABINY MTX"
+    },
+    {
+        "groupCode": "MTX3",
+        "groupName": "FILTRY OLEJU MTX"
+    },
+    {
+        "groupCode": "MTX4",
+        "groupName": "FILTRY PALIWA MTX"
+    },
+    {
+        "groupCode": "MTX5",
+        "groupName": "PLYNY DO CHLODNIC MTX"
+    },
+    {
+        "groupCode": "MTX6",
+        "groupName": "NAKLEJKI OGRANICZNIKI,ADR MTX"
+    },
+    {
+        "groupCode": "MTX7",
+        "groupName": "CHEMIA CARWASH MTX"
+    },
+    {
+        "groupCode": "MTX8",
+        "groupName": "SPREZYNY GAZOWE MTX"
+    },
+    {
+        "groupCode": "MTX9",
+        "groupName": "BLOTNIKI MTX"
+    },
+    {
+        "groupCode": "MTXA",
+        "groupName": "AKCESORIA MTX"
+    },
+    {
+        "groupCode": "MTXB",
+        "groupName": "KOMPRESORY MTX"
+    },
+    {
+        "groupCode": "MTXC",
+        "groupName": "AKUMULATORY MTX BATTERY"
+    },
+    {
+        "groupCode": "MTXD",
+        "groupName": "PRZEWODY ,AKCESORIA ELEKTRYCZNE MTX"
+    },
+    {
+        "groupCode": "MTXE",
+        "groupName": "FELGI MTX"
+    },
+    {
+        "groupCode": "MTXG",
+        "groupName": "DRAZKI KIEROWNICZE MTX"
+    },
+    {
+        "groupCode": "MTXH",
+        "groupName": "AMORTYZATORY MTX"
+    },
+    {
+        "groupCode": "MTXI",
+        "groupName": "KONEKTORY ELEKTRYCZNE-MTX"
+    },
+    {
+        "groupCode": "MTXJ",
+        "groupName": "HYDRAULIKA BEZARES"
+    },
+    {
+        "groupCode": "MTXK",
+        "groupName": "CZESCI KAROSERYJNE-MTX-CONVITEX"
+    },
+    {
+        "groupCode": "MTXL",
+        "groupName": "ROLKI DACHU MTX"
+    },
+    {
+        "groupCode": "MTXM",
+        "groupName": "PRZEKLADNIE KIEROWNICZE MTX"
+    },
+    {
+        "groupCode": "MTXN",
+        "groupName": "NARZEDZIA PROFESJONALNE MTX"
+    },
+    {
+        "groupCode": "MTXP",
+        "groupName": "PRZEWODY CHLODNICY MTX"
+    },
+    {
+        "groupCode": "MTXR",
+        "groupName": "ROLKI NAPINAJACE I PROWADZACE MTX"
+    },
+    {
+        "groupCode": "MTXS",
+        "groupName": "STRZEMIONA RESOROW+NAKRETKI MTX"
+    },
+    {
+        "groupCode": "MTXT",
+        "groupName": "TARCZE I BĘBNY MTX"
+    },
+    {
+        "groupCode": "MTXU",
+        "groupName": "ZESTAWY NAPRAWCZE MTX"
+    },
+    {
+        "groupCode": "MTXV",
+        "groupName": "SPRZEGLA VISCO MTX"
+    },
+    {
+        "groupCode": "MTXX",
+        "groupName": "KPL.NAPR.ZACISKOW MTX"
+    },
+    {
+        "groupCode": "MTXY",
+        "groupName": "CHEMIA MTX PROFESSIONAL"
+    },
+    {
+        "groupCode": "MTXZ",
+        "groupName": "ZACISKI HAMULCOWE REGENEROWANE MTX"
+    },
+    {
+        "groupCode": "MVM",
+        "groupName": "TABLICE OSTRZEGAWCZE I AKCESORIA SAMOCHO"
+    },
+    {
+        "groupCode": "MWF",
+        "groupName": "FELGI DO DOSTAWCZYCH MW"
+    },
+    {
+        "groupCode": "NAAS",
+        "groupName": "FILTRY NAAS"
+    },
+    {
+        "groupCode": "NAMA",
+        "groupName": "OPONY ROZNE"
+    },
+    {
+        "groupCode": "NARO",
+        "groupName": "NARZEDZIA ROZNE"
+    },
+    {
+        "groupCode": "NC",
+        "groupName": "ZAWORY EGR NEWCORE"
+    },
+    {
+        "groupCode": "NE",
+        "groupName": "CZESCI SILNIKOWE NE"
+    },
+    {
+        "groupCode": "NEO",
+        "groupName": "NARZEDZIA NEO"
+    },
+    {
+        "groupCode": "NERT",
+        "groupName": "CHEMIA NERTA"
+    },
+    {
+        "groupCode": "NEX",
+        "groupName": "CZESCI KAROSERYJNE-NEX"
+    },
+    {
+        "groupCode": "NGK",
+        "groupName": "NGK"
+    },
+    {
+        "groupCode": "NILF",
+        "groupName": "MYJKI CISNIENIOWE NILFISK"
+    },
+    {
+        "groupCode": "NIS",
+        "groupName": "CHLODNICE WODY NISSENS"
+    },
+    {
+        "groupCode": "NIS1",
+        "groupName": "CHLODNICE POWIETRZA NISSENS"
+    },
+    {
+        "groupCode": "NIS2",
+        "groupName": "CHLODNICE OLEJU NISSENS"
+    },
+    {
+        "groupCode": "NIS3",
+        "groupName": "VISCO NISSENS"
+    },
+    {
+        "groupCode": "NIS4",
+        "groupName": "ZBIORNIKI WYROWNAWCZE NISSENS"
+    },
+    {
+        "groupCode": "NIS5",
+        "groupName": "SPREZARKI KLIMATYZACJI NISSENS"
+    },
+    {
+        "groupCode": "NIS6",
+        "groupName": "CHLODNICE KLIMATYZACJI NISSENS"
+    },
+    {
+        "groupCode": "NIS7",
+        "groupName": "PAROWNIKI KLIMATYZACJI NISSENS"
+    },
+    {
+        "groupCode": "NIS8",
+        "groupName": "OSUSZACZE KLIMATYZACJI NISSENS"
+    },
+    {
+        "groupCode": "NIS9",
+        "groupName": "SILNIKI DMUCHAWY NISSENS"
+    },
+    {
+        "groupCode": "NISA",
+        "groupName": "NAGRZEWNICE NISSENS"
+    },
+    {
+        "groupCode": "NISB",
+        "groupName": "TURBOSPREZARKI NISSENS"
+    },
+    {
+        "groupCode": "NISC",
+        "groupName": "WENTYLATORY SILNIKA NISSENS"
+    },
+    {
+        "groupCode": "NISD",
+        "groupName": "ZAWORY ROZPREZNE KLIMATYZACJI NISSENS"
+    },
+    {
+        "groupCode": "NISG",
+        "groupName": "CHLODNICE I ZAWORY EGR NISSENS"
+    },
+    {
+        "groupCode": "NISH",
+        "groupName": "CZUJNIKI NISSENS"
+    },
+    {
+        "groupCode": "NNS-",
+        "groupName": "TOWARY TYMCZASOWE NOWY SĄCZ"
+    },
+    {
+        "groupCode": "NOCO",
+        "groupName": "LADOWARKI AKUMULATOROW NOCO"
+    },
+    {
+        "groupCode": "NORM",
+        "groupName": "OPASKI ZACISKOWE NORMA"
+    },
+    {
+        "groupCode": "NOXR",
+        "groupName": "CZUJNIKI NOX REGENEROWANE"
+    },
+    {
+        "groupCode": "NP",
+        "groupName": "TOWARY NIEPOGRUPOWAN"
+    },
+    {
+        "groupCode": "NR",
+        "groupName": "NAPINACZE I ROLKI"
+    },
+    {
+        "groupCode": "NRDX",
+        "groupName": "OPONY NORDEXX"
+    },
+    {
+        "groupCode": "NRF",
+        "groupName": "CHLODNICE WODY NRF"
+    },
+    {
+        "groupCode": "NRF1",
+        "groupName": "CHLODNICE POWIETRZA NRF"
+    },
+    {
+        "groupCode": "NRF2",
+        "groupName": "CHLODNICE OLEJU NRF"
+    },
+    {
+        "groupCode": "NRF3",
+        "groupName": "VISCO NRF"
+    },
+    {
+        "groupCode": "NRF4",
+        "groupName": "ZBIORNIKI WYROWNAWCZE NRF"
+    },
+    {
+        "groupCode": "NRF5",
+        "groupName": "SPREZARKI KLIMATYZACJI NRF"
+    },
+    {
+        "groupCode": "NRF6",
+        "groupName": "CHLODNICE KLIMATYZACJI NRF"
+    },
+    {
+        "groupCode": "NRF7",
+        "groupName": "PAROWNIKI KLIMATYZACJI NRF"
+    },
+    {
+        "groupCode": "NRF8",
+        "groupName": "OSUSZACZE KLIMATYZACJI NRF"
+    },
+    {
+        "groupCode": "NRF9",
+        "groupName": "SILNIKI DMUCHAWY NRF"
+    },
+    {
+        "groupCode": "NRFA",
+        "groupName": "NAGRZEWNICE NRF"
+    },
+    {
+        "groupCode": "NRFB",
+        "groupName": "RECYRKULATORY SPALIN NRF"
+    },
+    {
+        "groupCode": "NRFC",
+        "groupName": "KLIMATYZACJA NRF"
+    },
+    {
+        "groupCode": "NRFD",
+        "groupName": "WENTYLATORY SILNIKA NRF"
+    },
+    {
+        "groupCode": "NRFE",
+        "groupName": "TERMOSTATY NRF"
+    },
+    {
+        "groupCode": "NRFF",
+        "groupName": "CZUJNIKI NRF"
+    },
+    {
+        "groupCode": "NRFG",
+        "groupName": "PRZEWODY INTERCOOLER/TURBO"
+    },
+    {
+        "groupCode": "NSK",
+        "groupName": "ŁOŻYSKA NSK"
+    },
+    {
+        "groupCode": "NTN",
+        "groupName": "ŁOŻYSKA NTN"
+    },
+    {
+        "groupCode": "NUR",
+        "groupName": "CZESCI SILNIKOWE NURAL"
+    },
+    {
+        "groupCode": "ODYS",
+        "groupName": "AKUMULATORY ODYSSEY"
+    },
+    {
+        "groupCode": "OE G",
+        "groupName": "OE GERMANY"
+    },
+    {
+        "groupCode": "OEP",
+        "groupName": "OE OPEL"
+    },
+    {
+        "groupCode": "OFOR",
+        "groupName": "OPONY FORMULA"
+    },
+    {
+        "groupCode": "OG",
+        "groupName": "CZESCI DO OGRZEWAN / ZAMIENNIK"
+    },
+    {
+        "groupCode": "OGN",
+        "groupName": "GASNICE I APTECZKI OGNIOCHRON"
+    },
+    {
+        "groupCode": "OGRZ",
+        "groupName": "Pompy ogrzewania"
+    },
+    {
+        "groupCode": "OLEJ",
+        "groupName": "OLEJE ROZNE"
+    },
+    {
+        "groupCode": "OMP",
+        "groupName": "POMPY WODY I OLEJU OMP"
+    },
+    {
+        "groupCode": "ONR",
+        "groupName": "ONYARBI"
+    },
+    {
+        "groupCode": "OPO-",
+        "groupName": "TOWARY TYMCZASOWE OPOLE"
+    },
+    {
+        "groupCode": "OPOE",
+        "groupName": "OPONY ERACLE"
+    },
+    {
+        "groupCode": "OPON",
+        "groupName": "OPONY"
+    },
+    {
+        "groupCode": "OPTI",
+        "groupName": "PASKI OPTIBELT"
+    },
+    {
+        "groupCode": "OR",
+        "groupName": "ORUROWANIA PRZEDNIE"
+    },
+    {
+        "groupCode": "OREX",
+        "groupName": "OREX"
+    },
+    {
+        "groupCode": "ORIN",
+        "groupName": "ORINGI"
+    },
+    {
+        "groupCode": "ORL",
+        "groupName": "ORLANDI"
+    },
+    {
+        "groupCode": "ORLE",
+        "groupName": "OLEJE I SMARY ORLEN"
+    },
+    {
+        "groupCode": "OSL",
+        "groupName": "OSLONKI SZPILKI KOLA / AKCESORIA"
+    },
+    {
+        "groupCode": "OSOB",
+        "groupName": "CZESCI DO OSOBOWYCH"
+    },
+    {
+        "groupCode": "OSRA",
+        "groupName": "ZAROWKI I AKCESORIA OSRAM"
+    },
+    {
+        "groupCode": "OSRN",
+        "groupName": "ZAROWKI NEOLUX / OSRAM"
+    },
+    {
+        "groupCode": "OST-",
+        "groupName": "TOWARY TYMCZASOWe OSTRoW"
+    },
+    {
+        "groupCode": "OTAN",
+        "groupName": "OPONY OTANI POJAZDY CIEZAROWE"
+    },
+    {
+        "groupCode": "OTDS",
+        "groupName": "OPONY OTANI POJAZDY DOSTAWCZE"
+    },
+    {
+        "groupCode": "OTOS",
+        "groupName": "OPONY OTANI POJAZDY OSOBOWE"
+    },
+    {
+        "groupCode": "OTP",
+        "groupName": "CZESCI KAROSERYJNE -OTP OTOMOTIV"
+    },
+    {
+        "groupCode": "OTSA",
+        "groupName": "SPRZEGLA VISCA OT-SA"
+    },
+    {
+        "groupCode": "OYOK",
+        "groupName": "OPONY YOKOHAMA"
+    },
+    {
+        "groupCode": "P",
+        "groupName": "MAPY-PIĘTKA"
+    },
+    {
+        "groupCode": "P001",
+        "groupName": "PRZETWORN.NAPIĘCIA"
+    },
+    {
+        "groupCode": "P002",
+        "groupName": "PRZETWORNICE NAPIECIA PROD.POLSKA"
+    },
+    {
+        "groupCode": "P2",
+        "groupName": "DRAZKI KIEROWNICZE P2"
+    },
+    {
+        "groupCode": "PA",
+        "groupName": "PRZEW.PNEUM.POLIAMID"
+    },
+    {
+        "groupCode": "PAL",
+        "groupName": "PALETY DREWNIANE U202"
+    },
+    {
+        "groupCode": "PARK",
+        "groupName": "FILTRY,SEPARATORY,CZUJNIKI PARKER/RACOR"
+    },
+    {
+        "groupCode": "PAY",
+        "groupName": "CZESCI SILNIKOWE PAYEN"
+    },
+    {
+        "groupCode": "PCAN",
+        "groupName": "OLEJE PETRO CANADA"
+    },
+    {
+        "groupCode": "PE",
+        "groupName": "PETERS"
+    },
+    {
+        "groupCode": "PEOD",
+        "groupName": "ODCIĄGI ŁAŃCUCHOWE PEWAG"
+    },
+    {
+        "groupCode": "PETR",
+        "groupName": "OLEJE PETRONAS"
+    },
+    {
+        "groupCode": "PEW",
+        "groupName": "ŁAŃCUCHY ŚNIEŻNE PEWAG"
+    },
+    {
+        "groupCode": "PFAS",
+        "groupName": "LATY DO NAPRAWY PLANDEK PATCH FAST"
+    },
+    {
+        "groupCode": "PH",
+        "groupName": "ZAROWKI I LAMPY ROBOCZE PHILIPS"
+    },
+    {
+        "groupCode": "PHOE",
+        "groupName": "PODUSZKI PHOENIX"
+    },
+    {
+        "groupCode": "PHYD",
+        "groupName": "PODNOSNIKI HYDRAULICZNE"
+    },
+    {
+        "groupCode": "PHYS",
+        "groupName": "PODNOSNIKI HYDRAULICZNE SKAMET"
+    },
+    {
+        "groupCode": "PIA-",
+        "groupName": "TOWARY TYMCZASOWE PIASECZNO"
+    },
+    {
+        "groupCode": "PIER",
+        "groupName": "CZESCI SILNIKOWE PIERBURG"
+    },
+    {
+        "groupCode": "PIL-",
+        "groupName": "TOWARY TYMCZASOWE PILA"
+    },
+    {
+        "groupCode": "PIRE",
+        "groupName": "OPONY PIRELLI"
+    },
+    {
+        "groupCode": "PIS",
+        "groupName": "POMPY I SIŁOWN.KABIN,SKRETU KOL"
+    },
+    {
+        "groupCode": "PK",
+        "groupName": "POKROWCE NA KIEROWNICE"
+    },
+    {
+        "groupCode": "PKS",
+        "groupName": "PKS"
+    },
+    {
+        "groupCode": "PLAK",
+        "groupName": "CHEMIA PLAK"
+    },
+    {
+        "groupCode": "PLO-",
+        "groupName": "TOWARY TYMCZASOWE PLOCK"
+    },
+    {
+        "groupCode": "PMET",
+        "groupName": "ELEMENTY NADWOZIA BUS"
+    },
+    {
+        "groupCode": "PNR",
+        "groupName": "PNEUMATYKA ROZNE"
+    },
+    {
+        "groupCode": "PODS",
+        "groupName": "PODSTAWY MIECHOW"
+    },
+    {
+        "groupCode": "POK",
+        "groupName": "POKROWCE NA SIEDZENIA"
+    },
+    {
+        "groupCode": "POL",
+        "groupName": "POLMO ZBIORNIKI POWIETRZA, PALIWA"
+    },
+    {
+        "groupCode": "POLM",
+        "groupName": "UKLADY WYDECHOWE POLMOSTROW"
+    },
+    {
+        "groupCode": "POLP",
+        "groupName": "CZESCI KARESORYJNE POLIPLAST"
+    },
+    {
+        "groupCode": "POMP",
+        "groupName": "POMPY WODY PO REGENERACJI"
+    },
+    {
+        "groupCode": "POV",
+        "groupName": "WENTYLATORY, MISKI OLEJU, ZB.WYROWNAWCZE"
+    },
+    {
+        "groupCode": "POZ-",
+        "groupName": "TOWARY TYMCZASOWE POZNAN"
+    },
+    {
+        "groupCode": "PP",
+        "groupName": "NAKLEJKI OGRANICZNIKI,ADR"
+    },
+    {
+        "groupCode": "PR",
+        "groupName": "PODUSZKI PRIME-RIDE"
+    },
+    {
+        "groupCode": "PRD",
+        "groupName": "TARCZE HAMULCOWE-PRD"
+    },
+    {
+        "groupCode": "PREL",
+        "groupName": "PRZEWODY ELEKTRYCZNE"
+    },
+    {
+        "groupCode": "PREM",
+        "groupName": "ZAWORKI I CIEZARKI DO KOL PREMIER"
+    },
+    {
+        "groupCode": "PRES",
+        "groupName": "PRESSOL"
+    },
+    {
+        "groupCode": "PRO",
+        "groupName": "STRZEMIONA-PROHAND"
+    },
+    {
+        "groupCode": "PROD",
+        "groupName": "MATERIAŁY DO PRODUKCJI"
+    },
+    {
+        "groupCode": "PROG",
+        "groupName": "PROGUM"
+    },
+    {
+        "groupCode": "PROK",
+        "groupName": "PROKOM"
+    },
+    {
+        "groupCode": "PROM",
+        "groupName": "NARZEDZIA I URZADZENIA PROMA"
+    },
+    {
+        "groupCode": "PROP",
+        "groupName": "PROPLAST"
+    },
+    {
+        "groupCode": "PROT",
+        "groupName": "CHEMIA PROTEC"
+    },
+    {
+        "groupCode": "PROV",
+        "groupName": "PROVIA - WABCO"
+    },
+    {
+        "groupCode": "PRST",
+        "groupName": "CHEMIA PRESTONE"
+    },
+    {
+        "groupCode": "PRT",
+        "groupName": "ALTERNATORY I ROZRUSZNIKI PRESTOLITE"
+    },
+    {
+        "groupCode": "PRZ-",
+        "groupName": "TOWARY TYMCZASOWE PRZEMYŚL"
+    },
+    {
+        "groupCode": "PRZE",
+        "groupName": "PRZEWODU NADMUCHU I SPALIN DO OGRZEWAN"
+    },
+    {
+        "groupCode": "PT",
+        "groupName": "PASY TRANSPORTOWE"
+    },
+    {
+        "groupCode": "PTD",
+        "groupName": "PASY TRANS.EKSKLUSIV"
+    },
+    {
+        "groupCode": "PU",
+        "groupName": "PRZEW.PNEUM.POLIURET"
+    },
+    {
+        "groupCode": "PURF",
+        "groupName": "FILTRY PURFLUX"
+    },
+    {
+        "groupCode": "PW",
+        "groupName": "POMPY WSPOM.UKŁ.KIER"
+    },
+    {
+        "groupCode": "PW-M",
+        "groupName": "POMPY WODY - MTX"
+    },
+    {
+        "groupCode": "PWO",
+        "groupName": "POMPY WODY I OLEJU"
+    },
+    {
+        "groupCode": "Q",
+        "groupName": "QUATRO-USZCZELKI"
+    },
+    {
+        "groupCode": "Q8",
+        "groupName": "OLEJE Q8"
+    },
+    {
+        "groupCode": "QAS",
+        "groupName": "DZWIGNIE ROZPIERAKA - QAS - JOHN BRUCE"
+    },
+    {
+        "groupCode": "QH",
+        "groupName": "CHEMIA QUINTON HAZELL"
+    },
+    {
+        "groupCode": "QS6+",
+        "groupName": "PRZEWODY I AKCESORIA ELEKT.PHILLIPS QS6"
+    },
+    {
+        "groupCode": "R",
+        "groupName": "RURY PESSLA"
+    },
+    {
+        "groupCode": "RAD-",
+        "groupName": "TOWARY TYMCZASOWE RADOM"
+    },
+    {
+        "groupCode": "RAUF",
+        "groupName": "ZLACZKI RAUFOSS"
+    },
+    {
+        "groupCode": "REAL",
+        "groupName": "REALDUN-CZĘŚCI RÓŻNE"
+    },
+    {
+        "groupCode": "RECT",
+        "groupName": "RECTUS"
+    },
+    {
+        "groupCode": "REF",
+        "groupName": "LAMPY I REFLEKT.INNE"
+    },
+    {
+        "groupCode": "REG",
+        "groupName": "Regenerowane zawory EBS, inne"
+    },
+    {
+        "groupCode": "REGE",
+        "groupName": "UKLADY WYDECHOWE REGENEROWANE"
+    },
+    {
+        "groupCode": "REGU",
+        "groupName": "REGUPOL"
+    },
+    {
+        "groupCode": "REIN",
+        "groupName": "USZCZELKI VICTOR REINZ"
+    },
+    {
+        "groupCode": "REM",
+        "groupName": "RECYLKULATORY SPALIN REMANTE"
+    },
+    {
+        "groupCode": "REMA",
+        "groupName": "Regenerowane DPF - Rema"
+    },
+    {
+        "groupCode": "REMY",
+        "groupName": "DELCO REMY- ROZRUSZNIKI I ALTERNATORY"
+    },
+    {
+        "groupCode": "RESP",
+        "groupName": "RECYRKULATORY SPALIN"
+    },
+    {
+        "groupCode": "REV2",
+        "groupName": "OLEJE REVLINE FARM DO MASZYN ROLNICZYCH"
+    },
+    {
+        "groupCode": "REVL",
+        "groupName": "OLEJE I SMARY REVLINE"
+    },
+    {
+        "groupCode": "REX",
+        "groupName": "REXROTH"
+    },
+    {
+        "groupCode": "RHIN",
+        "groupName": "OPONY RHINO"
+    },
+    {
+        "groupCode": "RING",
+        "groupName": "RINGFEDER"
+    },
+    {
+        "groupCode": "RIS",
+        "groupName": "SPRZEGLA VISCO-RISSING"
+    },
+    {
+        "groupCode": "RO",
+        "groupName": "ROCKINGER"
+    },
+    {
+        "groupCode": "ROLG",
+        "groupName": "PODUSZKI I PODSTAWY ROLGUM"
+    },
+    {
+        "groupCode": "ROLL",
+        "groupName": "PROWADNICE DRZWI PRZESUWNYCH ROLKI BUS"
+    },
+    {
+        "groupCode": "ROTA",
+        "groupName": "RAN ROTA KONCOWKI DRAZKI"
+    },
+    {
+        "groupCode": "ROUL",
+        "groupName": "PASKI ROULUNDS"
+    },
+    {
+        "groupCode": "ROUO",
+        "groupName": "ROULUNDS-OKLADZINY"
+    },
+    {
+        "groupCode": "ROZR",
+        "groupName": "LEZD ROZRUSZNIKI I ALTERNATORY"
+    },
+    {
+        "groupCode": "RP",
+        "groupName": "RURY PESSLA NIERDZEW"
+    },
+    {
+        "groupCode": "RST-",
+        "groupName": "TOWARY TYMCZASOWE STALOWA WOLA"
+    },
+    {
+        "groupCode": "RT",
+        "groupName": "RURKI TERMOKURCZLIWE"
+    },
+    {
+        "groupCode": "RUBB",
+        "groupName": "Lampy Rubbolite"
+    },
+    {
+        "groupCode": "RUH",
+        "groupName": "UCHA DYSZLA RUHLICKE"
+    },
+    {
+        "groupCode": "RVI",
+        "groupName": "CZESCI ORYGINALNE RVI"
+    },
+    {
+        "groupCode": "RVLC",
+        "groupName": "CZESCI ORYGINALNE RENAULT LCV/BUS"
+    },
+    {
+        "groupCode": "RYB-",
+        "groupName": "TOWARY TYMACZASOWE RYBNIK"
+    },
+    {
+        "groupCode": "RYWA",
+        "groupName": "LUSTERKA-RYWAL"
+    },
+    {
+        "groupCode": "RYWZ",
+        "groupName": "ZABEZP.LADUKU,INNE WYROBY"
+    },
+    {
+        "groupCode": "RZE-",
+        "groupName": "TOWARY TYMCZASOWE RZESZÓW"
+    },
+    {
+        "groupCode": "S",
+        "groupName": "WIERTLA"
+    },
+    {
+        "groupCode": "S1",
+        "groupName": "SZYBKOZŁĄCZKI PLASTI"
+    },
+    {
+        "groupCode": "SABE",
+        "groupName": "SILOWNIKI SPRZEGLA SABEX"
+    },
+    {
+        "groupCode": "SABO",
+        "groupName": "SABO"
+    },
+    {
+        "groupCode": "SACA",
+        "groupName": "SACHS AMORTYZATORY"
+    },
+    {
+        "groupCode": "SACH",
+        "groupName": "SACHS SPRZEGLA"
+    },
+    {
+        "groupCode": "SAF",
+        "groupName": "CZESCI ORYGINALNE SAF"
+    },
+    {
+        "groupCode": "SAMP",
+        "groupName": "SAMPA"
+    },
+    {
+        "groupCode": "SAPO",
+        "groupName": "SAMPA MIECHY-MEMBRANY"
+    },
+    {
+        "groupCode": "SAT1",
+        "groupName": "SATA-I GRUPA"
+    },
+    {
+        "groupCode": "SAT2",
+        "groupName": "SATA-II GRUPA"
+    },
+    {
+        "groupCode": "SATA",
+        "groupName": "SATA-GRUPA GŁÓWNA"
+    },
+    {
+        "groupCode": "SAUE",
+        "groupName": "CZESCI SAUER by SAF"
+    },
+    {
+        "groupCode": "SAVA",
+        "groupName": "OPONY SAVA"
+    },
+    {
+        "groupCode": "SCAN",
+        "groupName": "CZESCI ORYGINALNE SCANIA"
+    },
+    {
+        "groupCode": "SCHA",
+        "groupName": "SCHWARZMUELLER"
+    },
+    {
+        "groupCode": "SCHM",
+        "groupName": "SCHMITZ CZESCI ORYGINALNE"
+    },
+    {
+        "groupCode": "SCHW",
+        "groupName": "TURBOSPREZARKI SCHWITZER"
+    },
+    {
+        "groupCode": "SDM",
+        "groupName": "Silniki elektr."
+    },
+    {
+        "groupCode": "SEC-",
+        "groupName": "TOWARY TYMCZASOWE SIERPC OD 03.2025"
+    },
+    {
+        "groupCode": "SEGE",
+        "groupName": "PIERSCIENIE SEGERA"
+    },
+    {
+        "groupCode": "SEM",
+        "groupName": "SEM"
+    },
+    {
+        "groupCode": "SEMP",
+        "groupName": "semperit semperflex"
+    },
+    {
+        "groupCode": "SERT",
+        "groupName": "SERTPLAS I INNE"
+    },
+    {
+        "groupCode": "SEV",
+        "groupName": "ROZPYLACZE SEVEN DIE"
+    },
+    {
+        "groupCode": "SF",
+        "groupName": "FILTRY SF"
+    },
+    {
+        "groupCode": "SH",
+        "groupName": "SILOWNIKI HAMULCOWE"
+    },
+    {
+        "groupCode": "SHEL",
+        "groupName": "OLEJE I SMARY SHELL"
+    },
+    {
+        "groupCode": "SIAT",
+        "groupName": "SIATKI NA REFLEKTORY"
+    },
+    {
+        "groupCode": "SIBO",
+        "groupName": "SZCZOTKI DO MYCIA POJAZDOW"
+    },
+    {
+        "groupCode": "SICI",
+        "groupName": "KRZYŻAKI SICIT"
+    },
+    {
+        "groupCode": "SIE-",
+        "groupName": "TOWARY TYMCZASOWE SIERPC"
+    },
+    {
+        "groupCode": "SIL",
+        "groupName": "PRZEWODY SILIKONOWE"
+    },
+    {
+        "groupCode": "SILB",
+        "groupName": "NARZEDZIA DO NAPRAWY GWINTU SILBERTOOL"
+    },
+    {
+        "groupCode": "SKF",
+        "groupName": "ŁOŻYSKA SKF"
+    },
+    {
+        "groupCode": "SKF1",
+        "groupName": "ZAWIESZENIE SKF"
+    },
+    {
+        "groupCode": "SKP",
+        "groupName": "KPL.NAPR.ZACISKOW SK-PROJEKT"
+    },
+    {
+        "groupCode": "SLP",
+        "groupName": "CZESCI ZAMIENNE SLP"
+    },
+    {
+        "groupCode": "SM",
+        "groupName": "SMILE-KPL.NAPRAWCZE"
+    },
+    {
+        "groupCode": "SMA",
+        "groupName": "CHEMIA NANOTECHNOLOGIES"
+    },
+    {
+        "groupCode": "SMAR",
+        "groupName": "OLEJE I SMARY SILESIA OIL"
+    },
+    {
+        "groupCode": "SNR",
+        "groupName": "ŁOŻYSKA SNR"
+    },
+    {
+        "groupCode": "SOCH",
+        "groupName": "ŚRODKI OCHRONY"
+    },
+    {
+        "groupCode": "SOD",
+        "groupName": "BONY SODEXO i KARTY PALIWOWE"
+    },
+    {
+        "groupCode": "SOL",
+        "groupName": "SOLBUS"
+    },
+    {
+        "groupCode": "SOLA",
+        "groupName": "SOLARIS"
+    },
+    {
+        "groupCode": "SOLI",
+        "groupName": "UCHA DYSZLA SOLID"
+    },
+    {
+        "groupCode": "SOMR",
+        "groupName": "SERWIS OPON MOBILNY RYBNIK"
+    },
+    {
+        "groupCode": "SONA",
+        "groupName": "CHEMIA SONAX"
+    },
+    {
+        "groupCode": "SOR",
+        "groupName": "CZESCI ORYGINALNE SOR"
+    },
+    {
+        "groupCode": "SORB",
+        "groupName": "SORBENT"
+    },
+    {
+        "groupCode": "SORL",
+        "groupName": "SORL PNEUMAT.I INNNE"
+    },
+    {
+        "groupCode": "SP",
+        "groupName": "RURY WYDECHOWE INNE"
+    },
+    {
+        "groupCode": "SPAL",
+        "groupName": "SILNIKI DMUCHAW,WENTYLTORY SPAL"
+    },
+    {
+        "groupCode": "SPAW",
+        "groupName": "ARTYKULY SPAWALNICZE"
+    },
+    {
+        "groupCode": "SPIC",
+        "groupName": "SPICER"
+    },
+    {
+        "groupCode": "SRUB",
+        "groupName": "SRUBY NAKRETKI PODKLADKI"
+    },
+    {
+        "groupCode": "STA",
+        "groupName": "STABILO"
+    },
+    {
+        "groupCode": "STAB",
+        "groupName": "SPREZYNY GAZOWE STABILUS"
+    },
+    {
+        "groupCode": "STAP",
+        "groupName": "STACYJKI I PRZELACZNIKI"
+    },
+    {
+        "groupCode": "STAR",
+        "groupName": "CZESCI STAR"
+    },
+    {
+        "groupCode": "STAT",
+        "groupName": "OLEJE STATOIL"
+    },
+    {
+        "groupCode": "STEI",
+        "groupName": "KLOCKI HAM.STEINHOF"
+    },
+    {
+        "groupCode": "STET",
+        "groupName": "TARCZE HAM.STEINHOF"
+    },
+    {
+        "groupCode": "STO-",
+        "groupName": "TOWARY TYMCZASOWE STRZELCE OPOLSKIE"
+    },
+    {
+        "groupCode": "STOM",
+        "groupName": "STOMIL PRZEWODY I WYKLADZINY"
+    },
+    {
+        "groupCode": "STP",
+        "groupName": "CHEMIA STP"
+    },
+    {
+        "groupCode": "STR",
+        "groupName": "STR"
+    },
+    {
+        "groupCode": "SUM",
+        "groupName": "LAMPY BLYSKOWE - SUMBEX"
+    },
+    {
+        "groupCode": "SWF",
+        "groupName": "SWF-PIORA WYCIERACZEK SILNICZKI"
+    },
+    {
+        "groupCode": "SWIA",
+        "groupName": "WALKI ROZRZADU SWIATEK"
+    },
+    {
+        "groupCode": "SYNT",
+        "groupName": "PLYNY DO CHLODNIC QARMAX"
+    },
+    {
+        "groupCode": "SZCZ",
+        "groupName": "TOWARY TYMCZASOWE SZCZECIN"
+    },
+    {
+        "groupCode": "ŚRTW",
+        "groupName": "ŚRODKI TRWAŁE"
+    },
+    {
+        "groupCode": "TAC",
+        "groupName": "Tarczki i papier do tachografu"
+    },
+    {
+        "groupCode": "TACH",
+        "groupName": "LINKI"
+    },
+    {
+        "groupCode": "TAKL",
+        "groupName": "CZESCI METALOWO-ALUMINIOWE TAKLER"
+    },
+    {
+        "groupCode": "TAR",
+        "groupName": "TARCZE DO CIECIA,SZLIFOWANIA"
+    },
+    {
+        "groupCode": "TAR-",
+        "groupName": "TOWARY TYMCZASOWE TARNÓW"
+    },
+    {
+        "groupCode": "TASM",
+        "groupName": "TAŚMY PAKOWE U204"
+    },
+    {
+        "groupCode": "TE",
+        "groupName": "KPL.NAPR.ZACISK HAM TRUCK EXPERT"
+    },
+    {
+        "groupCode": "TE-P",
+        "groupName": "TRUCK EXPERT POZOSTALE"
+    },
+    {
+        "groupCode": "TEC",
+        "groupName": "NARZEDZIA TECHMAN"
+    },
+    {
+        "groupCode": "TECH",
+        "groupName": "TECHNICOLL"
+    },
+    {
+        "groupCode": "TECM",
+        "groupName": "OPASKI PLASTIKOWE TECMAXX"
+    },
+    {
+        "groupCode": "TEM",
+        "groupName": "TEMAC-CZĘŚCI SKRZYNI"
+    },
+    {
+        "groupCode": "TEN",
+        "groupName": "TENDER"
+    },
+    {
+        "groupCode": "TENZ",
+        "groupName": "CHEMIA TENZI"
+    },
+    {
+        "groupCode": "TEPS",
+        "groupName": "WTYCZKI, CZUJNIKI - TE PARTS"
+    },
+    {
+        "groupCode": "TEX",
+        "groupName": "KLOCKI I OKLADZINY TEXTAR"
+    },
+    {
+        "groupCode": "TEX1",
+        "groupName": "URZADZENIA TEXA"
+    },
+    {
+        "groupCode": "TEXA",
+        "groupName": "OLEJE I SMARY TEXACO - DELO"
+    },
+    {
+        "groupCode": "TF",
+        "groupName": "TARCZE HAMULCA FOMAR"
+    },
+    {
+        "groupCode": "THER",
+        "groupName": "THERMOKING"
+    },
+    {
+        "groupCode": "TIM",
+        "groupName": "ŁOŻYSKA TIMKEN"
+    },
+    {
+        "groupCode": "TIP",
+        "groupName": "TIP-TOPOL PODUSZKI NEOTEC"
+    },
+    {
+        "groupCode": "TIR",
+        "groupName": "TIR-..."
+    },
+    {
+        "groupCode": "TIT1",
+        "groupName": "CHLODNICE WODY TITANX"
+    },
+    {
+        "groupCode": "TIT2",
+        "groupName": "CHLODNICE POWIETRZA TITANX"
+    },
+    {
+        "groupCode": "TIT3",
+        "groupName": "CHLODNICE OLEJU TITANX"
+    },
+    {
+        "groupCode": "TKAR",
+        "groupName": "CZESCI KAROSERYJNE-TANGDE"
+    },
+    {
+        "groupCode": "TKS",
+        "groupName": "CZUJNIKI I ZAWORY"
+    },
+    {
+        "groupCode": "TL",
+        "groupName": "LAMPY-TANGDE"
+    },
+    {
+        "groupCode": "TM",
+        "groupName": "ZACISKI REGENEROWANE"
+    },
+    {
+        "groupCode": "TMAK",
+        "groupName": "CHEMIA TECHMAKO"
+    },
+    {
+        "groupCode": "TMIT",
+        "groupName": "TURBOSPREZARKI MITSUBISHI"
+    },
+    {
+        "groupCode": "TNGR",
+        "groupName": "NARZEDZIA PROFESIONALNE-TARON"
+    },
+    {
+        "groupCode": "TOPI",
+        "groupName": "RÓŻNE"
+    },
+    {
+        "groupCode": "TOT",
+        "groupName": "OLEJE I SMARY TOTAL"
+    },
+    {
+        "groupCode": "TR",
+        "groupName": "Środki czystości-MTX Transnet"
+    },
+    {
+        "groupCode": "TRAD",
+        "groupName": "ZBIORNIKI NA WODE / AKCESORIA"
+    },
+    {
+        "groupCode": "TRID",
+        "groupName": "TRIDEC"
+    },
+    {
+        "groupCode": "TRUC",
+        "groupName": "TRUCKLINE"
+    },
+    {
+        "groupCode": "TRUL",
+        "groupName": "ZESTAWY DO ZACISKOW TRUCK LINE"
+    },
+    {
+        "groupCode": "TRW",
+        "groupName": "TRW ZAWIESZENIE"
+    },
+    {
+        "groupCode": "TRW1",
+        "groupName": "TRW UKLAD HAMULCOWY"
+    },
+    {
+        "groupCode": "TRW2",
+        "groupName": "TRW PRZEKLADNIE KIEROWNICZE"
+    },
+    {
+        "groupCode": "TT",
+        "groupName": "TRUCK-TECHNIC KPL.NA"
+    },
+    {
+        "groupCode": "TTEC",
+        "groupName": "TRUCKTEC-GERMANY"
+    },
+    {
+        "groupCode": "TTP",
+        "groupName": "TTP"
+    },
+    {
+        "groupCode": "TUNA",
+        "groupName": "CHEMIA SAMOCHODOWA TUNAP"
+    },
+    {
+        "groupCode": "TUNG",
+        "groupName": "TUNGSRAM"
+    },
+    {
+        "groupCode": "TUR",
+        "groupName": "OPONY TOURADOR"
+    },
+    {
+        "groupCode": "TURB",
+        "groupName": "TURBOSPREZARKI HOLSET"
+    },
+    {
+        "groupCode": "TURT",
+        "groupName": "CHEMIA TURTLE WAX"
+    },
+    {
+        "groupCode": "TYRI",
+        "groupName": "LAMPY ROBOCZE TYRI"
+    },
+    {
+        "groupCode": "TZER",
+        "groupName": "TZER-LI CZESCI ROZNE"
+    },
+    {
+        "groupCode": "U205",
+        "groupName": "WYPEŁNIACZE DO PACZEK"
+    },
+    {
+        "groupCode": "U206",
+        "groupName": "MATERIAŁY OPAKOWANIOWE INNE"
+    },
+    {
+        "groupCode": "U210",
+        "groupName": "TONERY"
+    },
+    {
+        "groupCode": "UC",
+        "groupName": "UNIVERSAL COMPONENTS"
+    },
+    {
+        "groupCode": "UGR",
+        "groupName": "UYGUR"
+    },
+    {
+        "groupCode": "ULO",
+        "groupName": "ULO OSWIETLENIE"
+    },
+    {
+        "groupCode": "ULUP",
+        "groupName": "ULUPAR"
+    },
+    {
+        "groupCode": "UNB",
+        "groupName": "KPL.NAPR.ZACISKOW UNIBRAKE"
+    },
+    {
+        "groupCode": "UNIR",
+        "groupName": "OPONY UNIROYAL"
+    },
+    {
+        "groupCode": "UPAL",
+        "groupName": "UKLAD PALIWA"
+    },
+    {
+        "groupCode": "URIP",
+        "groupName": "URZADZENIA ROZRUCHOWE I PROSTOWNIKI"
+    },
+    {
+        "groupCode": "USL",
+        "groupName": "USLUGA"
+    },
+    {
+        "groupCode": "USOD",
+        "groupName": "USŁUGI ODDZIAŁOWE - DO  ROZLICZEŃ MARŻY"
+    },
+    {
+        "groupCode": "VAD",
+        "groupName": "SPREZARKI POW.I ZESTAWY NAPR.-VADEN"
+    },
+    {
+        "groupCode": "VAD1",
+        "groupName": "VADEN-Pozostale podukty"
+    },
+    {
+        "groupCode": "VAL",
+        "groupName": "VALEO"
+    },
+    {
+        "groupCode": "VALS",
+        "groupName": "SPRZEGLA VALEO"
+    },
+    {
+        "groupCode": "VALV",
+        "groupName": "OLEJE VALVOLINE"
+    },
+    {
+        "groupCode": "VAN",
+        "groupName": "VANSTAR"
+    },
+    {
+        "groupCode": "VAR",
+        "groupName": "BATERIE VARTA"
+    },
+    {
+        "groupCode": "VARI",
+        "groupName": "VARIANT"
+    },
+    {
+        "groupCode": "VART",
+        "groupName": "AKUMULATORY VARTA"
+    },
+    {
+        "groupCode": "VDL",
+        "groupName": "VDL"
+    },
+    {
+        "groupCode": "VDO",
+        "groupName": "VDO"
+    },
+    {
+        "groupCode": "VER",
+        "groupName": "TERMOSTATY VERNET"
+    },
+    {
+        "groupCode": "VERI",
+        "groupName": "ŁAŃCUCHY ŚNIEŻNE VERIGA"
+    },
+    {
+        "groupCode": "VIGN",
+        "groupName": "VIGNAL"
+    },
+    {
+        "groupCode": "VIGO",
+        "groupName": "NARZEDZIA VIGOR"
+    },
+    {
+        "groupCode": "VIN",
+        "groupName": "ZAPACHY SAMOCHODOWE VINOVE"
+    },
+    {
+        "groupCode": "VITE",
+        "groupName": "CZUJNIKI NOX VITESCO"
+    },
+    {
+        "groupCode": "VIVA",
+        "groupName": "STEROWNIKI REGENEROWANE"
+    },
+    {
+        "groupCode": "VOGE",
+        "groupName": "VOGEL"
+    },
+    {
+        "groupCode": "VOIT",
+        "groupName": "VOITH"
+    },
+    {
+        "groupCode": "VOLV",
+        "groupName": "CZESCI ORYGINALNE VOLVO"
+    },
+    {
+        "groupCode": "VOSS",
+        "groupName": "ZLACZKI I ROZDZIELACZE VOSS"
+    },
+    {
+        "groupCode": "VVP",
+        "groupName": "ALTERNATORY VVP"
+    },
+    {
+        "groupCode": "VW",
+        "groupName": "CZESCI ORYGINALNE VW"
+    },
+    {
+        "groupCode": "W",
+        "groupName": "WURTH"
+    },
+    {
+        "groupCode": "WAB",
+        "groupName": "WABCO PNEUMATYKA"
+    },
+    {
+        "groupCode": "WAEC",
+        "groupName": "WAECO"
+    },
+    {
+        "groupCode": "WAHL",
+        "groupName": "TERMOSTATY WAHLER"
+    },
+    {
+        "groupCode": "WAS",
+        "groupName": "LAMPY WAŚ"
+    },
+    {
+        "groupCode": "WAW-",
+        "groupName": "TOWARY TYMCZASOWE WARSZAWA"
+    },
+    {
+        "groupCode": "WD40",
+        "groupName": "WD40"
+    },
+    {
+        "groupCode": "WEBA",
+        "groupName": "WEBASTO"
+    },
+    {
+        "groupCode": "WEG-",
+        "groupName": "TOWARY TYMCZASOWE WĘGRZYNOWO"
+    },
+    {
+        "groupCode": "WEL",
+        "groupName": "WAL NAPEDOWY WELTE"
+    },
+    {
+        "groupCode": "WEW",
+        "groupName": "RESORY -WEWELER"
+    },
+    {
+        "groupCode": "WFS",
+        "groupName": "FILTRY SEDZISZOW"
+    },
+    {
+        "groupCode": "WGUM",
+        "groupName": "Wyroby Gumowe"
+    },
+    {
+        "groupCode": "WIE-",
+        "groupName": "TOWARY TYMCZASOWE WIELUŃ"
+    },
+    {
+        "groupCode": "WIEL",
+        "groupName": "CZESCI ORYGINALNE WIELTON"
+    },
+    {
+        "groupCode": "WIN",
+        "groupName": "WINKLER"
+    },
+    {
+        "groupCode": "WINA",
+        "groupName": "WINNARD"
+    },
+    {
+        "groupCode": "WIND",
+        "groupName": "CZESCI DO WIND"
+    },
+    {
+        "groupCode": "WIRA",
+        "groupName": "ZLACZKI WIRA"
+    },
+    {
+        "groupCode": "WIST",
+        "groupName": "WISTRA"
+    },
+    {
+        "groupCode": "WIX",
+        "groupName": "FILTRY WIX"
+    },
+    {
+        "groupCode": "WLO-",
+        "groupName": "TOWARY TYMCZASOWE WŁOCŁAWEK"
+    },
+    {
+        "groupCode": "WM",
+        "groupName": "CZESCI GUMOWE"
+    },
+    {
+        "groupCode": "WOSM",
+        "groupName": "WOSIMAN-JMANY"
+    },
+    {
+        "groupCode": "WPR-",
+        "groupName": "TOWARY TYMCZASOWE PSARY"
+    },
+    {
+        "groupCode": "WRO-",
+        "groupName": "TOWARY TYMCZASOWE OŁAWA"
+    },
+    {
+        "groupCode": "WRP-",
+        "groupName": "WRP-KARTOTEKI TYMCZASOWE"
+    },
+    {
+        "groupCode": "WS",
+        "groupName": "WESEM-ZELMOT"
+    },
+    {
+        "groupCode": "WTRZ",
+        "groupName": "WTRYSKIWACZE"
+    },
+    {
+        "groupCode": "WUND",
+        "groupName": "ZAPACHY SAMOCHODOWE WUNDERBAUM"
+    },
+    {
+        "groupCode": "WURT",
+        "groupName": "CHEMIA WURTH"
+    },
+    {
+        "groupCode": "WYNN",
+        "groupName": "CHEMIA WYNNS/FORTE"
+    },
+    {
+        "groupCode": "XERA",
+        "groupName": "CHEMIA XERAMIC"
+    },
+    {
+        "groupCode": "XT",
+        "groupName": "HALOGENY"
+    },
+    {
+        "groupCode": "XXL",
+        "groupName": "UKLADY WYDECHOWE XXL"
+    },
+    {
+        "groupCode": "Y-",
+        "groupName": "Y-"
+    },
+    {
+        "groupCode": "YAZ",
+        "groupName": "WYCIAGARKI LINOWE BUS"
+    },
+    {
+        "groupCode": "YITA",
+        "groupName": "YITAO-PODUSZKI KABIN"
+    },
+    {
+        "groupCode": "YNY",
+        "groupName": "FILTRY YNY"
+    },
+    {
+        "groupCode": "YUM",
+        "groupName": "ZAWORY, KOMPRESORY, ZESTAWY YUMAK"
+    },
+    {
+        "groupCode": "Z",
+        "groupName": "ZAWORY I PROWADNICE PARADOWSCY"
+    },
+    {
+        "groupCode": "ZAB",
+        "groupName": "ZABEZPIECZENIA ŁADUN"
+    },
+    {
+        "groupCode": "ZAB-",
+        "groupName": "TOWARY TYMCZASOWE ZABIERZOW"
+    },
+    {
+        "groupCode": "ZACE",
+        "groupName": "ZACISKI HAMULCOWE REGENEROWANE ELERTE"
+    },
+    {
+        "groupCode": "ZAM-",
+        "groupName": "ZAM- towary tymczasowe"
+    },
+    {
+        "groupCode": "ZAP",
+        "groupName": "AKUMULATORY ZAP"
+    },
+    {
+        "groupCode": "ZAR",
+        "groupName": "ZAROWKI"
+    },
+    {
+        "groupCode": "ZEE",
+        "groupName": "OPONY ZEETEX"
+    },
+    {
+        "groupCode": "ZEGI",
+        "groupName": "ZEGIR"
+    },
+    {
+        "groupCode": "ZEST",
+        "groupName": "ZESTAWY NAPRAWDE ZLACZA OBD"
+    },
+    {
+        "groupCode": "ZF",
+        "groupName": "ZF"
+    },
+    {
+        "groupCode": "ZFO",
+        "groupName": "OLEJE ZF"
+    },
+    {
+        "groupCode": "ZIE-",
+        "groupName": "TOWARY TYMCZASOWE ZIELONA GORA"
+    },
+    {
+        "groupCode": "ZIK",
+        "groupName": "ELEMENTY METALOWE"
+    },
+    {
+        "groupCode": "ZL",
+        "groupName": "ZLACZKI METALOWE"
+    },
+    {
+        "groupCode": "ZLAC",
+        "groupName": "ZLACZA DO CYSTERN"
+    },
+    {
+        "groupCode": "ZWP",
+        "groupName": "ZABEZPIECZENIA WLEWU PALIWA,KONTENERA"
+    }
+]

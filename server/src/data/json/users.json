@@ -1,0 +1,24 @@
+[
+  {
+    "_id": "670000000000000000000001",
+    "imieNazwisko": "Jan Kowalski",
+    "email": "demo@attruck.eu",
+    "phone": "501-234-567",
+    "haslo": "$2b$10$nRKV5uvOfzwtWY9sbxRRWu8aL1HVTt5iRHe8c9ib7/eB8FzYLlkdm",
+    "adress": {
+      "postalCode": "97-500",
+      "voivodeship": "łódzkie",
+      "city": "Radomsko",
+      "street": "ul. Portowa",
+      "apt": "23"
+    },
+    "rola": "user",
+    "isEmailConfirmed": true,
+    "emailConfirmationToken": null,
+    "resetPasswordToken": null,
+    "resetPasswordExpires": null,
+    "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY3MDAwMDAwMDAwMDAwMDAwMDAwMDAwMSIsImlhdCI6MTc5NjI0NzExNiwiZXhwIjoxNzk2ODUxOTE2fQ.l-VQynGzG9C0FWNZw2IDXvp2yWAOQlMakfe52qy6yCA",
+    "createdAt": "2026-11-01T10:00:00.000Z",
+    "updatedAt": "2026-12-02T21:31:56.006Z"
+  }
+]

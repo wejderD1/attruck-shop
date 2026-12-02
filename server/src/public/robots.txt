@@ -1,0 +1,14 @@
+# Разрешаем всем поисковикам сканировать сайт
+User-agent: *
+Allow: /
+
+# Блокируем служебные страницы, которые не должны индексироваться
+Disallow: /403
+Disallow: /404
+Disallow: /order/success
+Disallow: /products/search
+Disallow: /user/userSignIn
+Disallow: /user/userRegister
+
+# Ссылка на sitemap
+Sitemap: https://attruck.eu/sitemap.xml

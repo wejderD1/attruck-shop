@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <rect width="120" height="120" rx="16" fill="#ffcb05"/>
+  <rect x="20" y="24" width="80" height="54" rx="6" fill="#111827"/>
+  <rect x="28" y="32" width="28" height="18" rx="2" fill="#ffcb05"/>
+  <rect x="64" y="32" width="28" height="18" rx="2" fill="#ffcb05"/>
+  <rect x="28" y="54" width="64" height="16" rx="2" fill="#f8fafc"/>
+  <text x="60" y="102" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="800" fill="#111827">InPost</text>
+</svg>

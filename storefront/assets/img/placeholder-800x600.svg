@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#f1f5f9"/>
+  <rect x="140" y="85" width="120" height="90" rx="12" fill="#cbd5e1"/>
+  <circle cx="176" cy="118" r="12" fill="#94a3b8"/>
+  <path d="M150 165 L188 128 L214 152 L232 136 L250 165 Z" fill="#64748b"/>
+  <text x="200" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1e3a8a">ATTruck.eu</text>
+  <text x="200" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#64748b">Czesci TIR i BUS</text>
+</svg>

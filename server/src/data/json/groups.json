@@ -1,0 +1,72 @@
+[
+  {
+    "groupCode": "TEX",
+    "groupName": "KLOCKI I TARCZE HAMULCOWE TEXTAR",
+    "lastUpdated": "2026-11-01T10:00:00.000Z"
+  },
+  {
+    "groupCode": "BOSA",
+    "groupName": "UKŁAD PALIWOWY I FILTRY BOSCH",
+    "lastUpdated": "2026-11-01T10:00:00.000Z"
+  },
+  {
+    "groupCode": "FR",
+    "groupName": "OŚWIETLENIE LED TIR FRISTOM",
+    "lastUpdated": "2026-11-01T10:00:00.000Z"
+  },
+  {
+    "groupCode": "EMA",
+    "groupName": "LAMPY OBWODOWE I ROBOCZE HORPOL",
+    "lastUpdated": "2026-11-01T10:00:00.000Z"
+  },
+  {
+    "groupCode": "STEI",
+    "groupName": "HAKI HOLOWNICZE I ZACZEPY STEINHOF",
+    "lastUpdated": "2026-11-01T10:00:00.000Z"
+  },
+  {
+    "groupCode": "LUST",
+    "groupName": "LUSTERKA I RAMIONA TIR TANGDE",
+    "lastUpdated": "2026-11-01T10:00:00.000Z"
+  },
+  {
+    "groupCode": "VART",
+    "groupName": "AKUMULATORY CIĘŻAROWE VARTA",
+    "lastUpdated": "2026-11-01T10:00:00.000Z"
+  },
+  {
+    "groupCode": "BANN",
+    "groupName": "AKUMULATORY DOSTAWCZE BANNER",
+    "lastUpdated": "2026-11-01T10:00:00.000Z"
+  },
+  {
+    "groupCode": "KTT",
+    "groupName": "LAMPY ZESPOLONE KT-TRADE",
+    "lastUpdated": "2026-11-01T10:00:00.000Z"
+  },
+  {
+    "groupCode": "CHEM",
+    "groupName": "CHEMIA SAMOCHODOWA I MYCIE TIR",
+    "lastUpdated": "2026-11-01T10:00:00.000Z"
+  },
+  {
+    "groupCode": "ADBL",
+    "groupName": "OLEJE, ADBLUE I PŁYNY EKSPLOATACYJNE",
+    "lastUpdated": "2026-11-01T10:00:00.000Z"
+  },
+  {
+    "groupCode": "PNEU",
+    "groupName": "PNEUMATYKA I ZAWIESZENIE TIR",
+    "lastUpdated": "2026-11-01T10:00:00.000Z"
+  },
+  {
+    "groupCode": "BUS",
+    "groupName": "CZĘŚCI DO BUSÓW (SPRINTER / DUCATO / MASTER)",
+    "lastUpdated": "2026-11-01T10:00:00.000Z"
+  },
+  {
+    "groupCode": "PASY",
+    "groupName": "MOCOWANIE ŁADUNKU I AKCESORIA TIR",
+    "lastUpdated": "2026-11-01T10:00:00.000Z"
+  }
+]

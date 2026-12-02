@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="16" fill="url(#bg)"/>
+  <circle cx="200" cy="142" r="92" fill="#14b8a6" fill-opacity="0.09"/>
+  <path d="M168 84 L232 84 L244 114 L244 198 Q244 208 234 208 L166 208 Q156 208 156 198 L156 114 Z" fill="#e0f2fe" stroke="#0369a1" stroke-width="6"/>
+        <rect x="184" y="66" width="32" height="18" rx="4" fill="#0369a1"/>
+        <rect x="170" y="132" width="60" height="44" rx="6" fill="#0284c7"/>
+        <circle cx="200" cy="154" r="10" fill="#ffffff"/>
+  <text x="200" y="252" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#0369a1">CHEMIA AUTO</text>
+  <text x="200" y="274" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#475569">Piany, zmywacze, DPF</text>
+</svg>

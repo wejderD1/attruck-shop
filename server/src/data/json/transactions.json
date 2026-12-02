@@ -1,0 +1,13 @@
+[
+  {
+    "_id": "670000000000000000000401",
+    "userId": "670000000000000000000001",
+    "orderId": "670000000000000000000301",
+    "amount": 647.00,
+    "currency": "PLN",
+    "paymentMethod": "przelew",
+    "status": "completed",
+    "transactionId": "DEMO-P24-261128001",
+    "createdAt": "2026-11-28T09:16:00.000Z"
+  }
+]

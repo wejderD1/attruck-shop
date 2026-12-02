@@ -1,0 +1,11 @@
+User-agent: *
+
+Disallow: /order
+Disallow: /user
+<<<<<<< HEAD
+Disallow: /products/search
+=======
+Disallow: /confirm-email
+>>>>>>> 797b9079b76c9f7563b8f41dcc97c23a9ef2364c
+
+Sitemap: https://attruck.eu/sitemap.xml
