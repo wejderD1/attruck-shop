@@ -25,22 +25,21 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "20"
-          cache: "npm"
 
       - name: Install dependencies
+        working-directory: ./storefront
         run: npm install
 
       - name: Build static site for GitHub Pages
+        working-directory: ./storefront
         env:
-          # Замените /attruck-shop/ на /<имя-вашего-репозитория>/
-          # (или поставьте / если репозиторий <username>.github.io)
           NUXT_APP_BASE_URL: /attruck-shop/
         run: npx nuxt build --preset github_pages
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./.output/public
+          path: ./storefront/.output/public
 
   deploy:
     environment:
@@ -50,5 +49,7 @@ jobs:
     needs: build
     steps:
       - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
         id: deployment
         uses: actions/deploy-pages@v4
